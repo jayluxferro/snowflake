@@ -1,0 +1,92 @@
+{
+    "popupEnabled": {
+        "message": "有効"
+    },
+    "appDesc": {
+        "message": "検閲下のユーザーがあなたのネットワークを使って Tor ネットワークに接続できるようにします。"
+    },
+    "popupRetry": {
+        "message": "再試行"
+    },
+    "popupStatusReady": {
+        "message": "Snowflake はユーザーの検閲回避を支援する準備ができています"
+    },
+    "popupLearnMore": {
+        "message": "詳細情報"
+    },
+    "popupStatusOff": {
+        "message": "Snowflake は無効です"
+    },
+    "popupStatusOn": {
+        "message": "現在接続しているユーザー数: $1"
+    },
+    "popupWebRTCOff": {
+        "message": "WebRTC 機能が検出されませんでした。"
+    },
+    "popupBridgeUnreachable": {
+        "message": "ブリッジに接続できませんでした。"
+    },
+    "popupDescOn": {
+        "message": "Snowflake が過去 24 時間に検閲回避を支援したユーザー数: $1"
+    },
+    "popupRetrying": {
+        "message": "再試行中..."
+    },
+    "popupRunInBackground": {
+        "message": "ブラウザーを閉じても実行し続ける"
+    },
+    "extensionOnboard": {
+        "message": "Snowflake ウェブ拡張機能をインストールしていただき、ありがとうございます！"
+    },
+    "consent": {
+        "message": "同意する"
+    },
+    "extensionOptout": {
+        "message": "このアドオンは、Snowflake プロキシーとして実行するために必要最小限のデータのみを送信します。上記のデータの送信またはプライバシーポリシーの一部に不快感を覚える場合は、Snowflake アドオンを削除することをお勧めいたします。"
+    },
+    "remove": {
+        "message": "Snowflake アドオンを削除する"
+    },
+    "extensionConsent": {
+        "message": "基本的な機能を提供するために、Snowflake プロキシー (ブラウザーにインストールしたアドオン) は、プロキシーのネットワーク設定に関するメタデータを Snowflake ブローカーに送信します。このメタデータは、プロキシーの IP アドレス (あなたの IP アドレス)、報告された NAT タイプ、あなた (プロキシー) が実行している Snowflake プロトコルのバージョン、プロキシー (インストールしたアドオン) がウェブ拡張機能であるという事実、プロキシー (インストールしたアドオン) にすでに接続されているクライアントの数です。このデータは、接続および集約統計の確立にのみ使用され、ブローカーには格納されません。収集および表示する情報の詳細につきましては、<a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">プライバシーポリシー</a>をご覧ください。準備ができましたら、下のボタンをクリックして Snowflake プロキシを有効にすることに同意いただけます。"
+    },
+    "popupNeedConsent": {
+        "message": "Snowflake を有効にする前に、プライバシーポリシーに同意してください。"
+    },
+    "consented": {
+        "message": "準備完了です！この度はブリッジを運用していただきありがとうございます。"
+    },
+    "popupConsent": {
+        "message": "同意ページを開く"
+    },
+    "badgeLocalStorageOff": {
+        "message": "ローカルストレージが有効になっていません。"
+    },
+    "installExtension": {
+        "message": "Snowflake プロキシーはすべてボランティアによって運用されていることをご存知ですか？つまり、ユーザーは、あなたのようなボランティアによって運用されているランダムな Snowflake ボランティアプロキシーに接続するのです。 そのため、ユーザーの検閲回避を支援したい場合は、Snowflake プロキシーをインストールして実行することをご検討ください。 唯一の前提条件は、お住まいの国のインターネットがまだ厳しく検閲されて<strong>いない</strong>ことです。"
+    },
+    "volunteer": {
+        "message": "Snowflake プロキシーをインストールして実行している世界中の何千人ものボランティアに参加できます。 Snowflake プロキシーを通じてユーザーがアクセスするウェブサイトについて心配する必要はありません。ユーザーがブラウジングする際の IP アドレスは、あなたの IP アドレスではなく、Tor の出口ノードの IP アドレスになります。"
+    },
+    "reportingBugs": {
+        "message": "バグを報告する"
+    },
+    "fileBug": {
+        "message": "Snowflake を使用中、または実行中に問題が発生した場合は、バグレポートの提出をご検討ください。 バグレポートを提出する方法は、次の 2 つがあります。"
+    },
+    "sharedAccount": {
+        "message": "識別子を生成してログインし、<a href=\"https://anonticket.torproject.org/\">匿名チケット</a>を提出します。 次に、<strong>すべてのプロジェクトのリスト</strong>から Snowflake プロジェクトを見つけて、新しい issue を作成します。"
+    },
+    "bugTracker": {
+        "message": "Tor Project の GitLab から<a href=\"https://anonticket.torproject.org/\">アカウントをリクエスト</a>し、Snowflake プロジェクトで <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">issue を開きます</a>。"
+    },
+    "descriptive": {
+        "message": "バグに関する情報をできるだけ詳細にご説明ください。可能であればバグを再現するのに役立つログメッセージも記載してください。"
+    },
+    "faq": {
+        "message": "Snowflake の使用に関するサポートを求める"
+    },
+    "support": {
+        "message": "Snowflake を使用して Tor に接続しようとして問題が発生した場合は、Tor サポートチャンネルに <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a> で連絡することができます。また、<a href=\"https://support.torproject.org/censorship/\">Tor サポートポータル</a>と <a href=\"https://forum.torproject.org/tag/snowflake\">Tor Forum</a> で回答を得ることもできます。"
+    }
+}

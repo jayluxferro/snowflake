@@ -1,0 +1,92 @@
+{
+    "popupWebRTCOff": {
+        "message": "WebRTC szolgáltatás nem észlelt."
+    },
+    "popupBridgeUnreachable": {
+        "message": "Sikertelen a hídhoz csatlakozás."
+    },
+    "popupDescOn": {
+        "message": "A Snowflake-ed az elmúlt 24 órában ennyi felhasználónak segített a cenzúra elkerülésében: $1"
+    },
+    "popupEnabled": {
+        "message": "Engedélyezve"
+    },
+    "popupLearnMore": {
+        "message": "További információ"
+    },
+    "popupStatusOff": {
+        "message": "A Snowflake kikapcsolt"
+    },
+    "popupStatusOn": {
+        "message": "Jelenleg kapcsolódott felhasználók száma: $1"
+    },
+    "popupStatusReady": {
+        "message": "A Snowflake-ed kész arra, hogy segítse a cenzúra elkerülését"
+    },
+    "popupRetry": {
+        "message": "Újra"
+    },
+    "popupRetrying": {
+        "message": "Újra próbálkozás ..."
+    },
+    "appDesc": {
+        "message": "Lehetővé teszi a cenzorált országok felhasználói számára, hogy a hálózati kapcsolatát használja a Tor hálózat elérésére."
+    },
+    "popupRunInBackground": {
+        "message": "Fusson tovább a böngésző bezárását követően"
+    },
+    "extensionOnboard": {
+        "message": "Köszönjük a Snowflake böngésző bővítmény telepítését!"
+    },
+    "extensionOptout": {
+        "message": "Ez a bővítmény csak a minimális adatot viszi át ahhoz, hogy egy Snowflake proxy-ként működjön. Ha kényelmetlennek érzed a fent említett adatok átvitelét vagy az adatvédelmi szabályzatunk bármely részét, ajánljuk, hogy távolítsd el a Snowflake bővítményt."
+    },
+    "remove": {
+        "message": "A Snowflake bővítmény eltávolítása"
+    },
+    "consent": {
+        "message": "Elfogadom"
+    },
+    "extensionConsent": {
+        "message": "Az alapvető funkcionalitás biztosításához a Snowflake proxy-k (a bővítmény, amit telepítettél a böngésződbe) küld valamennyi adatot a Snowflake brókernek a proxy hálózati konfigurációjáról. Ez a metaadat, részletesen: a proxy IP címe (az Ön IP címe), a NAT típusa, a futtatott snowflake (proxy) protokoll verziója, a tény, hogy a proxy (a telepített addon) egy böngésző bővítmény és a csatlakozott kliensek száma a proxy-ban (a telepített bővítményben). Ez az adat csak a kapcsolat felépítéséhez és aggregált statisztikákhoz szükséges és nem kerül a bróker által tárolásra. Tekintsd meg <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">adatvédelmi szabályzatunkat</a> további részletekért, hogy milyen információt gyűjtünk és jelenítünk meg. Ha készen állsz, megadhatod hozzájárulásod a lenti gombbal, így engedélyezve a Snowflake proxy futtatását."
+    },
+    "popupNeedConsent": {
+        "message": "Kérjük fogadd el adatvédelmi szabályzatunkat mielőtt engedélyezed a Snowflake-et."
+    },
+    "consented": {
+        "message": "Minden beállításra került! Köszönjük hogy futtatsz egy snowflake proxy-t!"
+    },
+    "popupConsent": {
+        "message": "Elfogadó oldal megnyitása"
+    },
+    "badgeLocalStorageOff": {
+        "message": "Helyi tárolás nem engedélyezett."
+    },
+    "reportingBugs": {
+        "message": "Hibajelentés"
+    },
+    "bugTracker": {
+        "message": "<a href=\"https://anonticket.torproject.org/\">Igényelj egy fiókot</a> a Tor Project GitLab-jához, majd <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">nyiss egy hibajegyet</a> a Snowflake projektben."
+    },
+    "descriptive": {
+        "message": "Kérjük legyél annyira leíró, amennyire lehet a hibajegyben és ha van rá lehetőséged csatold a logot, ami segítheti a probléma reprodukálását."
+    },
+    "installExtension": {
+        "message": "Tudtad, hogy a Snowflake proxykat teljes egészében önkéntesek üzemeltetik? Más szavakkal, a felhasználókat egy véletlenszerűen kiválasztott Snowflake önkéntes proxyhoz rendelik, amelyet egy olyan önkéntes üzemeltet, mint te! Ha tehát segíteni szeretnél az embereknek a cenzúra megkerülésében, fontold meg egy Snowflake proxy telepítését és üzemeltetését. Az egyetlen előfeltétel, hogy az internet az országodban <strong>még</strong> ne legyen erősen cenzúrázva."
+    },
+    "volunteer": {
+        "message": "Csatlakozhatsz a világ minden tájáról származó több ezer önkénteshez, aki Snowflake proxyt telepített és futtat. Nem kell aggódnod amiatt, hogy az emberek milyen weboldalakra lépnek be a Snowflake proxyján keresztül. A látható böngészési IP-címük az ő Tor kilépési csomópontjuknak fog megfelelni, nem a tiédnek."
+    },
+    "fileBug": {
+        "message": "Ha problémát tapasztalsz a Snowflake használata vagy futtatása során, kérjük, fontold meg egy hibajelentés benyújtását. A hibajelentés benyújtásának két módja van:"
+    },
+    "sharedAccount": {
+        "message": "Nyújts be egy <a href=\"https://anonticket.torproject.org/\">névtelen jegyet</a> úgy, hogy létrehozol egy azonosítót, és bejelentkezel. Ezután keresd meg a Snowflake projektet a <strong>List of all projects</strong> (az összes projekt listája) menüpont alatt, és hozz létre egy új jegyet (create a new issue)."
+    },
+    "faq": {
+        "message": "Segítség kérése a Snowflake használatához"
+    },
+    "support": {
+        "message": "Ha problémát tapasztalsz a Snowflake használatával a Torhoz való csatlakozás során, a Tor támogatási csatornája a <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a> alkalmazáson érhető el. Válaszokat találhatsz a <a href=\"https://support.torproject.org/censorship/\">Tor támogatási portálon</a> és a <a href=\"https://forum.torproject.org/tag/snowflake\">Tor fórumon</a> is."
+    }
+}

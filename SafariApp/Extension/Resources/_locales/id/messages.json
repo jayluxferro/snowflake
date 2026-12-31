@@ -1,0 +1,92 @@
+{
+    "popupEnabled": {
+        "message": "Aktif"
+    },
+    "popupLearnMore": {
+        "message": "Pelajari Selengkapnya"
+    },
+    "popupStatusOff": {
+        "message": "Snowflake sedang mati"
+    },
+    "popupStatusOn": {
+        "message": "Jumlah pengguna yang saat ini terhubung: $1"
+    },
+    "popupStatusReady": {
+        "message": "Snowflake Anda siap membantu pengguna menghindari penyensoran"
+    },
+    "popupWebRTCOff": {
+        "message": "Fitur WebRTC tidak terdeteksi."
+    },
+    "popupBridgeUnreachable": {
+        "message": "Tidak dapat terhubung ke jembatan."
+    },
+    "popupDescOn": {
+        "message": "Jumlah pengguna yang telah dibantu Snowflake Anda untuk menghindari penyensoran dalam 24 jam terakhir: $1"
+    },
+    "popupRetry": {
+        "message": "Coba Lagi"
+    },
+    "popupRetrying": {
+        "message": "Mencoba lagi..."
+    },
+    "appDesc": {
+        "message": "Izinkan pengguna di negara-negara yang menerapkan sensor untuk menggunakan koneksi jaringan Anda guna mengakses jaringan Tor."
+    },
+    "popupRunInBackground": {
+        "message": "Tetap berjalan saat browser ditutup"
+    },
+    "extensionOnboard": {
+        "message": "Terima kasih telah memasang ekstensi web Snowflake!"
+    },
+    "extensionOptout": {
+        "message": "Addon ini hanya mentransmisikan jumlah data minimal yang diperlukan untuk berfungsi sebagai proksi Snowflake. Jika Anda tidak nyaman dengan transmisi data yang dirinci di atas atau dengan bagian mana pun dari kebijakan privasi kami, kami menyarankan Anda menghapus addon Snowflake."
+    },
+    "remove": {
+        "message": "Hapus addon Snowflake"
+    },
+    "consent": {
+        "message": "Saya setuju"
+    },
+    "extensionConsent": {
+        "message": "Untuk menyediakan fungsionalitas dasar, proksi Snowflake (addon yang Anda pasang di browser) mengirim beberapa metadata ke broker Snowflake tentang pengaturan jaringan proksi. Metadata ini, secara lengkap, adalah: alamat IP proksi (alamat IP Anda), jenis NAT yang Anda laporkan, versi protokol snowflake yang Anda (proksi) jalankan, fakta bahwa proksi (addon yang Anda pasang) adalah webextension, dan jumlah klien yang sudah terhubung ke proksi (ke addon yang Anda pasang). Data ini hanya digunakan untuk pembentukan koneksi dan statistik agregat serta tidak disimpan di broker. Silakan lihat <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">kebijakan privasi</a> kami untuk detail lebih lanjut tentang informasi yang kami kumpulkan dan tampilkan. Ketika Anda siap, Anda dapat memberikan persetujuan untuk mengaktifkan proksi Snowflake Anda dengan mengeklik tombol di bawah ini."
+    },
+    "popupNeedConsent": {
+        "message": "Harap setujui kebijakan privasi kami sebelum mengaktifkan Snowflake."
+    },
+    "consented": {
+        "message": "Semua sudah siap! Terima kasih telah menjalankan proksi snowflake!"
+    },
+    "popupConsent": {
+        "message": "Buka halaman persetujuan"
+    },
+    "badgeLocalStorageOff": {
+        "message": "Penyimpanan lokal tidak diaktifkan."
+    },
+    "reportingBugs": {
+        "message": "Laporkan Bugs"
+    },
+    "bugTracker": {
+        "message": "<a href=\"https://anonticket.torproject.org/\">Minta sebuah akun</a> di GitLab Tor Project, lalu <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">buka isu baru</a> di proyek Snowflake."
+    },
+    "descriptive": {
+        "message": "Mohon untuk sedeskriptif mungkin dengan tiket Anda dan bila memungkinkan catat pesan yang akan membantu kami meniru bug."
+    },
+    "installExtension": {
+        "message": "Tahukah Anda bahwa proksi Snowflake dioperasikan sepenuhnya oleh para sukarelawan? Dengan kata lain, seorang pengguna akan dipasangkan dengan proksi sukarelawan Snowflake secara acak, yang dijalankan oleh sukarelawan seperti Anda! Jadi, jika Anda ingin membantu orang melewati sensor, pertimbangkan untuk memasang dan menjalankan proksi Snowflake. Satu-satunya prasyarat adalah Internet di negara Anda <strong>tidak</strong> sudah disensor secara berat."
+    },
+    "volunteer": {
+        "message": "Anda dapat bergabung dengan ribuan sukarelawan dari seluruh dunia yang telah memasang dan menjalankan proksi Snowflake. Tidak perlu khawatir situs web mana yang diakses orang melalui proksi Snowflake Anda. Alamat IP penelusuran yang terlihat akan cocok dengan node keluar Tor mereka, bukan milik Anda."
+    },
+    "fileBug": {
+        "message": "Jika Anda mengalami masalah dengan Snowflake—baik saat menggunakannya maupun saat menjalankannya—harap pertimbangkan untuk mengajukan laporan bug. Ada dua cara untuk mengajukan laporan bug:"
+    },
+    "sharedAccount": {
+        "message": "Buat <a href=\"https://anonticket.torproject.org/\">tiket anonim</a> dengan membuat sebuah pengenal lalu masuk menggunakannya. Setelah itu, temukan proyek Snowflake di <strong>List of all projects</strong> dan buat isu baru."
+    },
+    "faq": {
+        "message": "Mencari dukungan untuk menggunakan Snowflake"
+    },
+    "support": {
+        "message": "Jika Anda mengalami masalah saat mencoba terhubung ke Tor menggunakan Snowflake, saluran dukungan Tor dapat dihubungi melalui <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a>. Anda juga dapat menelusuri <a href=\"https://support.torproject.org/censorship/\">Portal Dukungan Tor</a> dan <a href=\"https://forum.torproject.org/tag/snowflake\">Forum Tor</a> untuk jawaban."
+    }
+}

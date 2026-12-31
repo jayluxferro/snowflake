@@ -1,0 +1,706 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05AA68D282B6929B4BD0B8B5 /* snowflake.js in Resources */ = {isa = PBXBuildFile; fileRef = 0421C9FE8F9A4164B5337F06 /* snowflake.js */; };
+		05E480420C695B8904AEF499 /* Snowflake Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2A98E595FFDFCE18A1EE5BE7 /* Snowflake Extension.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		06C1B32B2D942C6433454ECF /* SafariServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4FD8FE4A8D138AC2604D8E16 /* SafariServices.framework */; };
+		2233485C71C822216E429122 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 995A73E445177D5062F26C0F /* SafariWebExtensionHandler.swift */; };
+		2C53173234904A129C66DC44 /* embed.html in Resources */ = {isa = PBXBuildFile; fileRef = E115DC503FC58DE88316C09A /* embed.html */; };
+		2FFFD3675413E8EA70CF842B /* SafariServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4FD8FE4A8D138AC2604D8E16 /* SafariServices.framework */; };
+		39A52863F04C912D11CF5CD3 /* embed.css in Resources */ = {isa = PBXBuildFile; fileRef = AECEB459C9CF5F3C302E7986 /* embed.css */; };
+		39F6AEA460431615FA283184 /* SafariServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4FD8FE4A8D138AC2604D8E16 /* SafariServices.framework */; };
+		41A04F8B56863549BEF75DA2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5CF92C6EE360838C05641F3 /* ContentView.swift */; };
+		5AE47B7DCF625DA1AAC9A841 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 995A73E445177D5062F26C0F /* SafariWebExtensionHandler.swift */; };
+		5EB0DB6F193152775D2DCE9A /* embed.js in Resources */ = {isa = PBXBuildFile; fileRef = 280F2C869BBE62A54CD0F566 /* embed.js */; };
+		658604AE1311716B74BB2293 /* index.css in Resources */ = {isa = PBXBuildFile; fileRef = 3C97C6BCE2E76083C16B6C97 /* index.css */; };
+		6A12D30E360FF79487AE6E27 /* index.js in Resources */ = {isa = PBXBuildFile; fileRef = 821F2CE716B4B48FD48F306D /* index.js */; };
+		7E290B05558B0210375D4B6C /* assets in Resources */ = {isa = PBXBuildFile; fileRef = 280811A7DB20F112F636C5B9 /* assets */; };
+		835E145FAE6B4EFA7609632F /* mv3messaging.js in Resources */ = {isa = PBXBuildFile; fileRef = D8CE287B1945533850D6C8E4 /* mv3messaging.js */; };
+		855D997D73B9BA3C89A708B5 /* bootstrap.css in Resources */ = {isa = PBXBuildFile; fileRef = 7B06C9EBA01973D9EC893A4E /* bootstrap.css */; };
+		879C43AA1C34FA3095A0277D /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 26D022195FB706A7F6BB2EB4 /* popup.js */; };
+		8A96202C7B717537D3A482A4 /* consent.js in Resources */ = {isa = PBXBuildFile; fileRef = 7CB96A2E2AE8091BF03CC01D /* consent.js */; };
+		8C4E1549DFAAD00CA045B400 /* maybeChangeBackgroundPermission.js in Resources */ = {isa = PBXBuildFile; fileRef = 3F7332EF4046BE46D9AA3AE3 /* maybeChangeBackgroundPermission.js */; };
+		8E95823DBD1C444C54E90B0F /* SnowflakeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DE0861B43E95480B11D9B8A /* SnowflakeApp.swift */; };
+		900C328D212C5B69FA34953A /* ExtensionStateMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 682D2DC6AD8B9086BF21CA9E /* ExtensionStateMonitor.swift */; };
+		A7820E4F6915BAAB73D9981F /* SnowflakeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C3C122C941E0EE465640E61 /* SnowflakeTests.swift */; };
+		AAC872E8BF3598D571B251B3 /* consent.html in Resources */ = {isa = PBXBuildFile; fileRef = 035C46DE71EDDF411690EB82 /* consent.html */; };
+		CC03047D4CC26BC84C224F05 /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = F0CE32B9A0B95D0260F730B5 /* _locales */; };
+		E00B82DCA9B926294965D4B6 /* tor-logo-inverse.png in Resources */ = {isa = PBXBuildFile; fileRef = 4A7B76A3E5A3332D66CBDFC7 /* tor-logo-inverse.png */; };
+		EF9F1B2E3C7C4B00320D28F3 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 889084A3530F6FB9C5CCAED4 /* manifest.json */; };
+		F44E333FBAE25EE4DF1EB26B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A6DBB6DF8BACE41CC8A6455A /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1B8335C1393583D173B5D986 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AFF554EF7318E74D9A8EBC40 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5D56EFE180AADF54E980B0FE;
+			remoteInfo = "Snowflake Extension";
+		};
+		4164F86CFF83DE77E7706F49 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AFF554EF7318E74D9A8EBC40 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 70BE3C177BDA2E8BE4B70AAD;
+			remoteInfo = Snowflake;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		40C9CDED85CD86668FEB18B2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				05E480420C695B8904AEF499 /* Snowflake Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0335DE112D2588460F48F76E /* Snowflake.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Snowflake.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		035C46DE71EDDF411690EB82 /* consent.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = consent.html; sourceTree = "<group>"; };
+		0421C9FE8F9A4164B5337F06 /* snowflake.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = snowflake.js; sourceTree = "<group>"; };
+		26D022195FB706A7F6BB2EB4 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = popup.js; sourceTree = "<group>"; };
+		2703E641220AE044AB820625 /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
+		280811A7DB20F112F636C5B9 /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; name = assets; path = SafariApp/Extension/Resources/assets; sourceTree = SOURCE_ROOT; };
+		280F2C869BBE62A54CD0F566 /* embed.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = embed.js; sourceTree = "<group>"; };
+		2A98E595FFDFCE18A1EE5BE7 /* Snowflake Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Snowflake Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3C97C6BCE2E76083C16B6C97 /* index.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = index.css; sourceTree = "<group>"; };
+		3DE0861B43E95480B11D9B8A /* SnowflakeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnowflakeApp.swift; sourceTree = "<group>"; };
+		3F7332EF4046BE46D9AA3AE3 /* maybeChangeBackgroundPermission.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = maybeChangeBackgroundPermission.js; sourceTree = "<group>"; };
+		4A7B76A3E5A3332D66CBDFC7 /* tor-logo-inverse.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "tor-logo-inverse.png"; sourceTree = "<group>"; };
+		4FD8FE4A8D138AC2604D8E16 /* SafariServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SafariServices.framework; path = System/Library/Frameworks/SafariServices.framework; sourceTree = SDKROOT; };
+		5C3C122C941E0EE465640E61 /* SnowflakeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnowflakeTests.swift; sourceTree = "<group>"; };
+		682D2DC6AD8B9086BF21CA9E /* ExtensionStateMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionStateMonitor.swift; sourceTree = "<group>"; };
+		7B06C9EBA01973D9EC893A4E /* bootstrap.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = bootstrap.css; sourceTree = "<group>"; };
+		7CB96A2E2AE8091BF03CC01D /* consent.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = consent.js; sourceTree = "<group>"; };
+		821F2CE716B4B48FD48F306D /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = index.js; sourceTree = "<group>"; };
+		889084A3530F6FB9C5CCAED4 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
+		8E112C015E6253201AF196CC /* SnowflakeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SnowflakeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		995A73E445177D5062F26C0F /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		A5CF92C6EE360838C05641F3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A6DBB6DF8BACE41CC8A6455A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AECEB459C9CF5F3C302E7986 /* embed.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = embed.css; sourceTree = "<group>"; };
+		D8CE287B1945533850D6C8E4 /* mv3messaging.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = mv3messaging.js; sourceTree = "<group>"; };
+		E115DC503FC58DE88316C09A /* embed.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = embed.html; sourceTree = "<group>"; };
+		F0CE32B9A0B95D0260F730B5 /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = SafariApp/Extension/Resources/_locales; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		77751620898D53C5F4784630 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39F6AEA460431615FA283184 /* SafariServices.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		899B322214DE3C18461076FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2FFFD3675413E8EA70CF842B /* SafariServices.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF9A956B849918CE4DBAE3B0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				06C1B32B2D942C6433454ECF /* SafariServices.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		11210DEEEBB00FA6301665DD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A6DBB6DF8BACE41CC8A6455A /* Assets.xcassets */,
+				A5CF92C6EE360838C05641F3 /* ContentView.swift */,
+				682D2DC6AD8B9086BF21CA9E /* ExtensionStateMonitor.swift */,
+				3DE0861B43E95480B11D9B8A /* SnowflakeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		202C10FA77BC313116E738DB /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				995A73E445177D5062F26C0F /* SafariWebExtensionHandler.swift */,
+				2C209CBCE0225F81675E93F3 /* Resources */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		26F08EC946100A5C3033E9A2 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				5C3C122C941E0EE465640E61 /* SnowflakeTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		2C209CBCE0225F81675E93F3 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F0CE32B9A0B95D0260F730B5 /* _locales */,
+				280811A7DB20F112F636C5B9 /* assets */,
+				7B06C9EBA01973D9EC893A4E /* bootstrap.css */,
+				035C46DE71EDDF411690EB82 /* consent.html */,
+				7CB96A2E2AE8091BF03CC01D /* consent.js */,
+				AECEB459C9CF5F3C302E7986 /* embed.css */,
+				E115DC503FC58DE88316C09A /* embed.html */,
+				280F2C869BBE62A54CD0F566 /* embed.js */,
+				3C97C6BCE2E76083C16B6C97 /* index.css */,
+				821F2CE716B4B48FD48F306D /* index.js */,
+				889084A3530F6FB9C5CCAED4 /* manifest.json */,
+				3F7332EF4046BE46D9AA3AE3 /* maybeChangeBackgroundPermission.js */,
+				D8CE287B1945533850D6C8E4 /* mv3messaging.js */,
+				26D022195FB706A7F6BB2EB4 /* popup.js */,
+				0421C9FE8F9A4164B5337F06 /* snowflake.js */,
+				4A7B76A3E5A3332D66CBDFC7 /* tor-logo-inverse.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4B7EAC08E62D348B5CD1AAEA /* SafariApp */ = {
+			isa = PBXGroup;
+			children = (
+				11210DEEEBB00FA6301665DD /* App */,
+				202C10FA77BC313116E738DB /* Extension */,
+				26F08EC946100A5C3033E9A2 /* Tests */,
+			);
+			path = SafariApp;
+			sourceTree = "<group>";
+		};
+		66C7C3C17960E0C626141909 = {
+			isa = PBXGroup;
+			children = (
+				DCF4DEC61AC0DC21FFB729A8 /* Config */,
+				4B7EAC08E62D348B5CD1AAEA /* SafariApp */,
+				733E7D75520711C42764590B /* Frameworks */,
+				A768FA812ACA4EC6B7D4D870 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		733E7D75520711C42764590B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4FD8FE4A8D138AC2604D8E16 /* SafariServices.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A768FA812ACA4EC6B7D4D870 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2A98E595FFDFCE18A1EE5BE7 /* Snowflake Extension.appex */,
+				0335DE112D2588460F48F76E /* Snowflake.app */,
+				8E112C015E6253201AF196CC /* SnowflakeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DCF4DEC61AC0DC21FFB729A8 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				2703E641220AE044AB820625 /* Version.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5D56EFE180AADF54E980B0FE /* Snowflake Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F177A61A7C88FE4812215455 /* Build configuration list for PBXNativeTarget "Snowflake Extension" */;
+			buildPhases = (
+				14962ED52850FD8D317B82BB /* Sources */,
+				5E0B360CD7F406659D7AAD3C /* Resources */,
+				DF9A956B849918CE4DBAE3B0 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Snowflake Extension";
+			packageProductDependencies = (
+			);
+			productName = "Snowflake Extension";
+			productReference = 2A98E595FFDFCE18A1EE5BE7 /* Snowflake Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		70BE3C177BDA2E8BE4B70AAD /* Snowflake */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 018AF426998531EA8406A2B8 /* Build configuration list for PBXNativeTarget "Snowflake" */;
+			buildPhases = (
+				61D683F033365551DFF642E3 /* Sources */,
+				53D3C88A47FA7CF4243054D7 /* Resources */,
+				77751620898D53C5F4784630 /* Frameworks */,
+				40C9CDED85CD86668FEB18B2 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BA2C24E92AB0165824653127 /* PBXTargetDependency */,
+			);
+			name = Snowflake;
+			packageProductDependencies = (
+			);
+			productName = Snowflake;
+			productReference = 0335DE112D2588460F48F76E /* Snowflake.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E758C6388A4864C9F4B575C6 /* SnowflakeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 39831551ABFEFAC7B88B8596 /* Build configuration list for PBXNativeTarget "SnowflakeTests" */;
+			buildPhases = (
+				34B98B36ACCB55A3E2943A21 /* Sources */,
+				899B322214DE3C18461076FB /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				547A657CBE9EE8933FE5D3C0 /* PBXTargetDependency */,
+			);
+			name = SnowflakeTests;
+			packageProductDependencies = (
+			);
+			productName = SnowflakeTests;
+			productReference = 8E112C015E6253201AF196CC /* SnowflakeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AFF554EF7318E74D9A8EBC40 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					5D56EFE180AADF54E980B0FE = {
+						DevelopmentTeam = 3Y37VQ6H2R;
+						ProvisioningStyle = Automatic;
+					};
+					70BE3C177BDA2E8BE4B70AAD = {
+						DevelopmentTeam = 3Y37VQ6H2R;
+						ProvisioningStyle = Automatic;
+					};
+					E758C6388A4864C9F4B575C6 = {
+						DevelopmentTeam = 3Y37VQ6H2R;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B7A87AB3CE49508D023659DD /* Build configuration list for PBXProject "Snowflake" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 66C7C3C17960E0C626141909;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A768FA812ACA4EC6B7D4D870 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				70BE3C177BDA2E8BE4B70AAD /* Snowflake */,
+				5D56EFE180AADF54E980B0FE /* Snowflake Extension */,
+				E758C6388A4864C9F4B575C6 /* SnowflakeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		53D3C88A47FA7CF4243054D7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F44E333FBAE25EE4DF1EB26B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E0B360CD7F406659D7AAD3C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC03047D4CC26BC84C224F05 /* _locales in Resources */,
+				7E290B05558B0210375D4B6C /* assets in Resources */,
+				855D997D73B9BA3C89A708B5 /* bootstrap.css in Resources */,
+				AAC872E8BF3598D571B251B3 /* consent.html in Resources */,
+				8A96202C7B717537D3A482A4 /* consent.js in Resources */,
+				39A52863F04C912D11CF5CD3 /* embed.css in Resources */,
+				2C53173234904A129C66DC44 /* embed.html in Resources */,
+				5EB0DB6F193152775D2DCE9A /* embed.js in Resources */,
+				658604AE1311716B74BB2293 /* index.css in Resources */,
+				6A12D30E360FF79487AE6E27 /* index.js in Resources */,
+				EF9F1B2E3C7C4B00320D28F3 /* manifest.json in Resources */,
+				8C4E1549DFAAD00CA045B400 /* maybeChangeBackgroundPermission.js in Resources */,
+				835E145FAE6B4EFA7609632F /* mv3messaging.js in Resources */,
+				879C43AA1C34FA3095A0277D /* popup.js in Resources */,
+				05AA68D282B6929B4BD0B8B5 /* snowflake.js in Resources */,
+				E00B82DCA9B926294965D4B6 /* tor-logo-inverse.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		14962ED52850FD8D317B82BB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2233485C71C822216E429122 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34B98B36ACCB55A3E2943A21 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5AE47B7DCF625DA1AAC9A841 /* SafariWebExtensionHandler.swift in Sources */,
+				A7820E4F6915BAAB73D9981F /* SnowflakeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61D683F033365551DFF642E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41A04F8B56863549BEF75DA2 /* ContentView.swift in Sources */,
+				900C328D212C5B69FA34953A /* ExtensionStateMonitor.swift in Sources */,
+				8E95823DBD1C444C54E90B0F /* SnowflakeApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		547A657CBE9EE8933FE5D3C0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 70BE3C177BDA2E8BE4B70AAD /* Snowflake */;
+			targetProxy = 4164F86CFF83DE77E7706F49 /* PBXContainerItemProxy */;
+		};
+		BA2C24E92AB0165824653127 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5D56EFE180AADF54E980B0FE /* Snowflake Extension */;
+			targetProxy = 1B8335C1393583D173B5D986 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		111EA7CE6A6AB77AC5A28115 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2703E641220AE044AB820625 /* Version.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		1E0CC7CD762910E3901403F6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER).Tests";
+				PRODUCT_NAME = SnowflakeTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Snowflake.app/Contents/MacOS/Snowflake";
+			};
+			name = Debug;
+		};
+		34613463A885DEC7955BC2F5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2703E641220AE044AB820625 /* Version.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		531DF5386F01E120582D9FEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SafariApp/Extension/SnowflakeExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = SafariApp/Extension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(EXTENSION_BUNDLE_IDENTIFIER)";
+				PRODUCT_MODULE_NAME = Snowflake_Extension;
+				PRODUCT_NAME = "Snowflake Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		7A403F667FFE1E63325BB605 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SafariApp/App/Snowflake.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = SafariApp/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = Snowflake;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		883425DE0C3AB2AE66FF4D57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SafariApp/Extension/SnowflakeExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = SafariApp/Extension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(EXTENSION_BUNDLE_IDENTIFIER)";
+				PRODUCT_MODULE_NAME = Snowflake_Extension;
+				PRODUCT_NAME = "Snowflake Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		AC4ED6E11FB92BE6E0BD68CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SafariApp/App/Snowflake.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = SafariApp/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = Snowflake;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		E6573822B0F93B0E031417F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER).Tests";
+				PRODUCT_NAME = SnowflakeTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Snowflake.app/Contents/MacOS/Snowflake";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		018AF426998531EA8406A2B8 /* Build configuration list for PBXNativeTarget "Snowflake" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC4ED6E11FB92BE6E0BD68CF /* Debug */,
+				7A403F667FFE1E63325BB605 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		39831551ABFEFAC7B88B8596 /* Build configuration list for PBXNativeTarget "SnowflakeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1E0CC7CD762910E3901403F6 /* Debug */,
+				E6573822B0F93B0E031417F4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B7A87AB3CE49508D023659DD /* Build configuration list for PBXProject "Snowflake" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				111EA7CE6A6AB77AC5A28115 /* Debug */,
+				34613463A885DEC7955BC2F5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F177A61A7C88FE4812215455 /* Build configuration list for PBXNativeTarget "Snowflake Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				531DF5386F01E120582D9FEE /* Debug */,
+				883425DE0C3AB2AE66FF4D57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AFF554EF7318E74D9A8EBC40 /* Project object */;
+}

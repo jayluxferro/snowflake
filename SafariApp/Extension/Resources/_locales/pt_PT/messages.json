@@ -1,0 +1,92 @@
+{
+    "popupStatusOn": {
+        "message": "Número de utilizadores atualmente ligados: $1"
+    },
+    "popupStatusOff": {
+        "message": "Snowflake está desativado"
+    },
+    "popupStatusReady": {
+        "message": "O seu Snowflake está pronto para ajudar os utilizadores a contornar a censura"
+    },
+    "popupWebRTCOff": {
+        "message": "A funcionalidade WebRTC não foi detetada."
+    },
+    "popupBridgeUnreachable": {
+        "message": "Não foi possível ligar à ponte."
+    },
+    "popupDescOn": {
+        "message": "Número de utilizadores que o seu Snowflake ajudou a contornar a censura nas últimas 24 horas: $1"
+    },
+    "popupEnabled": {
+        "message": "Ativado"
+    },
+    "popupLearnMore": {
+        "message": "Saber mais"
+    },
+    "popupRetry": {
+        "message": "Repetir"
+    },
+    "popupRetrying": {
+        "message": "A tentar novamente ..."
+    },
+    "appDesc": {
+        "message": "Permita que os utilizadores nos países censurados utilizem a sua ligação de rede para acederem à rede Tor."
+    },
+    "popupRunInBackground": {
+        "message": "Quando o navegador é fechado manter em execução"
+    },
+    "extensionOnboard": {
+        "message": "Obrigado por instalar a extensão da Web Snowflake!"
+    },
+    "extensionOptout": {
+        "message": "Este complemento transmite apenas a quantidade mínima de dados necessários para funcionar como um proxy Snowflake. Se não se sentir confortável com a transmissão dos dados enumerados acima ou com qualquer parte da nossa política de privacidade, recomendamos que remova o complemento Snowflake."
+    },
+    "remove": {
+        "message": "Remover o extra Snowflake"
+    },
+    "consent": {
+        "message": "Eu autorizo"
+    },
+    "extensionConsent": {
+        "message": "Para fornecer a funcionalidade básica, os proxies Snowflake (o extra que instalou no seu browser) enviam alguns metadados ao corretor Snowflake sobre a configuração de rede do proxy. Estes metadados são, exaustivamente: o endereço IP do proxy (o seu endereço de IP), o tipo de NAT comunicado, a versão do protocolo Snowflake que você (o proxy) está a executar, o facto de o proxy (a extensão que instalou) ser uma extensão da Web e o número de clientes já ligados ao proxy (à extensão que instalou). Esses dados são usados apenas para o estabelecimento da ligação e estatísticas agregadas e não são armazenados no intermediário. Consulte nossa <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">política de privacidade</a> para obter mais detalhes sobre as informações que coletamos e exibimos. Quando estiver pronto, pode autorizar a ativação do seu proxy Snowflake clicando no botão em baixo."
+    },
+    "popupNeedConsent": {
+        "message": "Aceite a nossa política de privacidade antes de ativar o Snowflake."
+    },
+    "consented": {
+        "message": "Está tudo pronto! Obrigado por executar um proxy snowflake!"
+    },
+    "popupConsent": {
+        "message": "Abrir página de consentimento"
+    },
+    "badgeLocalStorageOff": {
+        "message": "O armazenamento local não está ativado."
+    },
+    "installExtension": {
+        "message": "Sabia que os proxies de Snowflake são geridos inteiramente por voluntários? Por outras palavras, um utilizador é associado a um proxy voluntário de Snowflake aleatório, que é gerido por um voluntário como você! Por isso, se quiser ajudar as pessoas a contornar a censura, considere instalar e gerir um proxy Snowflake. O único pré-requisito é que a Internet no seu país <strong>não</strong> esteja fortemente censurada."
+    },
+    "volunteer": {
+        "message": "Pode juntar-se a milhares de voluntários de todo o mundo que têm um proxy Snowflake instalado e a funcionar. Não há necessidade de se preocupar com os sites que as pessoas estão a aceder através do seu proxy Snowflake. O endereço de IP de navegação visível delas corresponderá ao nodo de saída do Tor, não ao seu."
+    },
+    "reportingBugs": {
+        "message": "Reportar Erros"
+    },
+    "fileBug": {
+        "message": "Se encontrar problemas com o Snowflake - quer esteja a utilizá-lo ou a executá-lo -, considere a possibilidade de apresentar um relatório de erros.  Existem duas formas de registar um relatório de erros:"
+    },
+    "sharedAccount": {
+        "message": "Arquive um <a href=\"https://anonticket.onionize.space/\">ticket anónimo</a> gerando um identificador e iniciando sessão com ele. Em seguida, localize o projeto Snowflake na <strong>Lista de todos os projetos</strong> e crie um novo problema."
+    },
+    "bugTracker": {
+        "message": "<a href=\"https://gitlab.onionize.space/\">Peça uma conta no</a> Tor Project GitLab, daí <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">abra um novo problema</a> no projeto Snowflake."
+    },
+    "descriptive": {
+        "message": "Tente ser o mais descritivo possível no seu pedido e, se possível, inclua mensagens de registo que nos ajudarão a reproduzir o erro."
+    },
+    "faq": {
+        "message": "Procura de apoio para a utilização do Snowflake"
+    },
+    "support": {
+        "message": "Se encontrar problemas ao tentar ligar ao Tor usando o Snowflake, o canal de apoio do Tor pode ser contactado no <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a>. Também pode navegar no <a href=\"https://support.torproject.org/censorship/\">Portal de Apoio do Tor</a> e no <a href=\"https://forum.torproject.netorg/tag/snowflake\">Fórum do Tor</a> para obter respostas."
+    }
+}

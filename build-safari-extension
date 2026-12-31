@@ -1,57 +1,11 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -euo pipefail
 
-# src directory path
-src_directory="./src"
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$ROOT_DIR"
 
-# built extension path
-built_extension_path="$src_directory/build-webext"
-
-# safari extension resource path
-safari_extension_resource_path="extension/Shared (Extension)/Resources"
-
-# pull latest update from tor repo
-snowflake_repo="https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake-webext.git"
-echo "[-] Fetching update from tor repository."
-if [ -d $src_directory ];
-then
-  rm -rf "$src_directory"
+if [[ "${SKIP_SYNC:-0}" != "1" ]]; then
+  ./scripts/sync-upstream.sh
 fi
 
-git clone  "$snowflake_repo" "$src_directory"
-
-# build web extension
-if [ -d $src_directory ];
-then
-  echo "[-] Building extension."
-  python3 sed-fix.py
-  cd $src_directory
-  npm install
-  npm run webext gecko
-  cd ..
-
-  if [ -d "$built_extension_path" ];
-  then
-    # remove old files
-    echo "[-] Updating resource files."
-    rm -rf "$safari_extension_resource_path"
-    cp -rf "$built_extension_path" "$safari_extension_resource_path"
-  fi
-
-  # build xcode project
-  cd "$safari_extension_resource_path/../../"
-  xcodebuild
-
-  # complete
-  cd ../..
-  if [ -d "$src_directory" ];
-  then
-    rm -rf "$src_directory"
-  fi
-
-  # delete buggy translations
-  rm -rf extension/Shared\ \(Extension\)/Resources/_locales/el
-  rm -rf extension/Shared\ \(Extension\)/Resources/_locales/pl
-  rm -rf extension/Shared\ \(Extension\)/Resources/_locales/ro
-fi
-
-echo "[+] Process completed."
+exec make dist "$@"

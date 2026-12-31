@@ -1,0 +1,6 @@
+// Version and signing configuration for Snowflake Safari Extension
+MARKETING_VERSION = 2.4.0
+CURRENT_PROJECT_VERSION = 1
+DEVELOPMENT_TEAM = 3Y37VQ6H2R
+APP_BUNDLE_IDENTIFIER = org.sperixlabs.torproject-snowflake
+EXTENSION_BUNDLE_IDENTIFIER = org.sperixlabs.torproject-snowflake.Extension

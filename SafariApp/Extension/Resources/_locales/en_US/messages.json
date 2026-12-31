@@ -1,0 +1,92 @@
+{
+  "appDesc": {
+    "message": "Allow users in censored countries to use your network connection to access the Tor network."
+  },
+  "popupEnabled": {
+    "message": "Enabled"
+  },
+  "popupRunInBackground": {
+    "message": "Keep running when the browser is closed"
+  },
+  "popupLearnMore": {
+    "message": "Learn more"
+  },
+  "popupStatusOff": {
+    "message": "Snowflake is off"
+  },
+  "popupStatusOn": {
+    "message": "Number of users currently connected: $1"
+  },
+  "popupStatusReady": {
+    "message": "Your Snowflake is ready to help users circumvent censorship"
+  },
+  "popupWebRTCOff": {
+    "message": "WebRTC feature is not detected."
+  },
+  "popupBridgeUnreachable": {
+    "message": "Could not connect to the bridge."
+  },
+  "popupNeedConsent": {
+    "message": "Please consent to our privacy policy before enabling Snowflake."
+  },
+  "popupDescOn": {
+    "message": "Number of users your Snowflake has helped circumvent censorship in the last 24 hours: $1"
+  },
+  "popupRetry": {
+    "message": "Retry"
+  },
+  "popupConsent": {
+    "message": "Open consent page"
+  },
+  "popupRetrying": {
+    "message": "Retrying ..."
+  },
+  "badgeLocalStorageOff": {
+    "message": "Local storage is not enabled."
+  },
+  "extensionOnboard": {
+    "message": "Thank you for installing the Snowflake web extension!"
+  },
+  "installExtension": {
+    "message": "Did you know that Snowflake proxies are operated entirely by volunteers? In other words, a user gets matched with a random Snowflake volunteer proxy, which is run by a volunteer like you! So, if you want to help people bypass censorship, consider installing and running a Snowflake proxy. The only prerequisite is that the Internet in your country is <strong>not</strong> heavily censored already."
+  },
+  "volunteer": {
+    "message": "You can join thousands of volunteers from around the world who have a Snowflake proxy installed and running. There is no need to worry about which websites people are accessing through your Snowflake proxy. Their visible browsing IP address will match their Tor exit node, not yours."
+  },
+  "extensionConsent": {
+    "message": "To provide basic functionality, Snowflake proxies (the addon you have installed in your browser) send some metadata to the Snowflake broker about the proxy's networking setup. This metadata is, exhaustively: the IP address of the proxy (your IP address), your reported NAT type, the version of the snowflake protocol you (the proxy) is running, the fact that the proxy (the addon you have installed) is a webextension, and the number of clients already connected to the proxy (to the addon you have installed). This data is used only for the establishment of the connection and aggregate statics and is not stored at the broker. Please view our <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">privacy policy</a> for more details on the information we collect and display. When you are ready, you can consent to enable your Snowflake proxy by clicking the button below."
+  },
+  "consent": {
+    "message": "I consent"
+  },
+  "extensionOptout": {
+    "message": "This addon only transmits the minimal amount of data required to perform as a Snowflake proxy. If you are uncomfortable with the transmission of data enumerated above or with any part of our privacy policy, we recommend you remove the Snowflake addon."
+  },
+  "remove": {
+    "message": "Remove the Snowflake addon"
+  },
+  "consented": {
+    "message": "You're all set! Thank you for running a snowflake proxy!"
+  },
+  "reportingBugs": {
+    "message": "Reporting Bugs"
+  },
+  "fileBug": {
+    "message": "If you encounter problems with Snowflake - whether you're using it or running it -, please consider filing a bug report.  There are two ways to file a bug report:"
+  },
+  "sharedAccount": {
+    "message": "File an <a href=\"https://anonticket.torproject.org/\">anonymous ticket</a> by generating an identifier and logging in with it. Then, find the Snowflake project in the <strong>List of all projects</strong> and create a new issue."
+  },
+  "bugTracker": {
+    "message": "<a href=\"https://anonticket.torproject.org/\">Request an account</a> at the Tor Project GitLab, then <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">open a new issue</a> in the Snowflake project."
+  },
+  "descriptive": {
+    "message": "Please try to be as descriptive as possible with your ticket and if possible include log messages that will help us reproduce the bug."
+  },
+  "faq": {
+    "message": "Seeking support with using Snowflake"
+  },
+  "support": {
+    "message": "If you encounter issues while trying to connect to Tor using Snowflake, the Tor support channel can be reached on <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a>. You can also browse the <a href=\"https://support.torproject.org/censorship/\">Tor Support Portal</a> and the <a href=\"https://forum.torproject.org/tag/snowflake\">Tor Forum</a> for answers."
+  }
+}

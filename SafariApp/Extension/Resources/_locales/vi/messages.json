@@ -1,0 +1,92 @@
+{
+    "popupStatusOff": {
+        "message": "Snowflake đã tắt"
+    },
+    "popupStatusOn": {
+        "message": "Số lượng người dùng hiện tại đã được kết nối: $1"
+    },
+    "popupWebRTCOff": {
+        "message": "Tính năng WebRTC không được phát hiện."
+    },
+    "popupStatusReady": {
+        "message": "Snowflake của bạn đã sẵn sàng để giúp đỡ mọi người vượt qua sự kiểm duyệt"
+    },
+    "popupBridgeUnreachable": {
+        "message": "Đã không thể kết nối đến cầu Bridge."
+    },
+    "popupDescOn": {
+        "message": "Số lượng người dùng đã được Snowflake của bạn giúp đỡ vượt qua sự kiểm duyệt trong vòng 24 giờ qua: $1"
+    },
+    "popupEnabled": {
+        "message": "Đã kích hoạt"
+    },
+    "popupLearnMore": {
+        "message": "Tìm hiểu thêm"
+    },
+    "popupRetry": {
+        "message": "Thử lại"
+    },
+    "popupRetrying": {
+        "message": "Đang thử lại ..."
+    },
+    "appDesc": {
+        "message": "Cho phép người dùng ở các quốc gia bị kiểm duyệt sử dụng kết nối mạng của bạn để truy cập mạng lưới Tor Network."
+    },
+    "popupRunInBackground": {
+        "message": "Tiếp tục chạy khi trình duyệt bị đóng"
+    },
+    "extensionOnboard": {
+        "message": "Xin chân thành cảm tạ bạn đã cài đặt tiện ích bổ sung Snowflake!"
+    },
+    "popupNeedConsent": {
+        "message": "Vui lòng đồng thuận với chính sách quyền riêng tư của chúng tôi trước khi bật Snowflake."
+    },
+    "extensionOptout": {
+        "message": "Tiện ích bổ sung này chỉ truyền tải lượng dữ liệu cần thiết tối thiểu để vận hành như một proxy Snowflake. Nếu bạn cảm thấy không thoải mái với việc truyền tải dữ liệu được liệt kê ở trên hoặc với bất kỳ mục nào trong chính sách riêng tư của chúng tôi, chúng tôi khuyên bạn nên gỡ bỏ tiện ích bổ sung Snowflake."
+    },
+    "remove": {
+        "message": "Gỡ bỏ tiện ích bổ sung Snowflake"
+    },
+    "consent": {
+        "message": "Tôi đồng thuận"
+    },
+    "extensionConsent": {
+        "message": "Nhằm cung cấp tính năng sơ yếu, các proxy Snowflake (tiện ích mà bạn vừa cài đặt trong trình duyệt của mình) sẽ gửi một số dữ liệu metadata (siêu dữ liệu) tới cục trao đổi Snowflake broker về thiết lập mạng của proxy. Metadata này, nói một cách quán triệt, bao gồm: địa chỉ IP của proxy (địa chỉ IP của bạn), kiểu NAT được báo cáo của bạn, phiên bản protocol Snowflake (phiên bản của proxy) mà bạn đang cho chạy, thông tin xác nhận rằng proxy (tiện ích mà bạn vừa cài) là một tiện ích web, cùng với số lượng những máy khách client hiện đã kết nối tới proxy (của chính tiện ích web của bạn). Bộ dữ liệu này chỉ được sử dụng cho việc thiết lập kết nối và tổng hợp làm thống kê mà thôi và sẽ không được lưu trữ lại trong broker. Xin vui lòng ghé thăm <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\"> chính sách riêng tư của chúng tôi</a> để biết thêm chi tiết về thông tin mà chúng tôi thâu thập cũng như hiển thị. Một khi bạn đã sẵn sàng, bạn có thể đồng thuận để bật kích hoạt proxy Snowflake của bạn thông qua nút bấm ngay dưới đây."
+    },
+    "consented": {
+        "message": "Bạn đã sẵn sàng rồi đó! Xin cảm tạ bạn lần nữa vì đã kích hoạt vận hành proxy cho snowflake!"
+    },
+    "popupConsent": {
+        "message": "Mở trang đồng thuận"
+    },
+    "badgeLocalStorageOff": {
+        "message": "Bộ nhớ cục bộ chưa được bật."
+    },
+    "installExtension": {
+        "message": "Bạn có biết rằng các proxy Snowflake được vận hành hoàn toàn bởi các tình nguyện viên? Nói theo cách khác, một người dùng được ghép ngẫu nhiên với một proxy tình nguyện Snowflake, được chạy bởi một tình nguyện viên giống như bạn vậy! Do đó, nếu bạn muốn giúp đỡ mọi người vượt qua sự kiểm duyệt, hãy xem xét cài đặt và chạy một proxy Snowflake. Điều kiện tiên quyết duy nhất là internet tại quốc gia của bạn vẫn <strong>không</strong> bị kiểm duyệt gắt gao nặng nề."
+    },
+    "volunteer": {
+        "message": "Bạn có thể sát cánh, góp sức cùng hàng nghìn tình nguyện viên đến từ khắp nơi trên thế giới, những người đã và đang vận hành các proxy Snowflake. Không có gì phải lo lắng hay thắc mắc về việc liệu có những trang web nào mà mọi người đang truy cập thông qua proxy Snowflake của bạn cả. Địa chỉ IP duyệt web chính chủ của họ sẽ ăn khớp với nút giao Tor thoát ra (Tor exit node) của họ, chứ không phải địa chỉ của bạn."
+    },
+    "reportingBugs": {
+        "message": "Báo cáo lỗi"
+    },
+    "fileBug": {
+        "message": "Nếu bạn gặp sự cố với Snowflake - cho dù bạn đang sử dụng hay đang chạy nó -, hãy cân nhắc gửi báo cáo lỗi.   Có hai cách để gửi báo cáo lỗi:"
+    },
+    "sharedAccount": {
+        "message": "Đệ trình một <a href=\"https://anonticket.onionize.space/\">vé ẩn danh</a> bằng cách tạo số nhận dạng và đăng nhập bằng số đó. Sau đó, tìm dự án Snowflake trong<strong>Danh sách tất cả các dự án</strong> và tạo một vấn đề mới."
+    },
+    "bugTracker": {
+        "message": "<a href=\"https://gitlab.onionize.space/\">Yêu cầu một tài khoản</a> tại Dự án Tor Gitlab, sau đó <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">mở một vấn đề mới</a> trong dự án Snowflake."
+    },
+    "descriptive": {
+        "message": "Hãy điền mô tả chi tiết nhất có thể với phiếu của bạn, và nếu có thể, hãy kèm theo nhật kí để chúng tôi có thể dễ dàng sửa lỗi."
+    },
+    "faq": {
+        "message": "Tìm kiếm sự hỗ trợ bằng cách sử dụng Snowflake"
+    },
+    "support": {
+        "message": "Nếu bạn gặp sự cố khi cố gắng kết nối với Tor bằng Snowflake, bạn có thể liên hệ với kênh hỗ trợ Tor trên <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a>. Bạn cũng có thể duyệt qua <a href=\"https://support.torproject.org/censorship/\">Cổng hỗ trợ Tor</a> và <a href=\"https://forum.torproject.org/tag/snowflake\">Diễn đàn Tor</a> cho câu trả lời."
+    }
+}

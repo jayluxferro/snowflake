@@ -1,0 +1,118 @@
+name: Snowflake
+options:
+  bundleIdPrefix: org.sperixlabs
+  deploymentTarget:
+    macOS: "13.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+  defaultConfig: Release
+
+configFiles:
+  Debug: Config/Version.xcconfig
+  Release: Config/Version.xcconfig
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    ENABLE_HARDENED_RUNTIME: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+    DEAD_CODE_STRIPPING: YES
+    COMBINE_HIDPI_IMAGES: YES
+  configs:
+    Debug:
+      ONLY_ACTIVE_ARCH: YES
+      DEBUG_INFORMATION_FORMAT: dwarf
+      SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+    Release:
+      ONLY_ACTIVE_ARCH: NO
+      ARCHS: "$(ARCHS_STANDARD)"
+      DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
+      SWIFT_COMPILATION_MODE: wholemodule
+      SWIFT_OPTIMIZATION_LEVEL: "-O"
+
+targets:
+  Snowflake:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: SafariApp/App
+        excludes:
+          - Info.plist
+          - Snowflake.entitlements
+    settings:
+      base:
+        PRODUCT_NAME: Snowflake
+        PRODUCT_BUNDLE_IDENTIFIER: "$(APP_BUNDLE_IDENTIFIER)"
+        INFOPLIST_FILE: SafariApp/App/Info.plist
+        CODE_SIGN_ENTITLEMENTS: SafariApp/App/Snowflake.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/../Frameworks"
+    dependencies:
+      - target: Snowflake Extension
+        embed: true
+        codeSign: true
+      - sdk: SafariServices.framework
+    scheme:
+      testTargets:
+        - SnowflakeTests
+      gatherCoverageData: false
+
+  Snowflake Extension:
+    type: app-extension
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: SafariApp/Extension/SafariWebExtensionHandler.swift
+      - path: SafariApp/Extension/Resources
+        excludes:
+          - "assets/**"
+          - "_locales/**"
+          - "**/.DS_Store"
+        buildPhase: resources
+      - path: SafariApp/Extension/Resources/assets
+        type: folder
+        buildPhase: resources
+      - path: SafariApp/Extension/Resources/_locales
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_NAME: "Snowflake Extension"
+        PRODUCT_MODULE_NAME: Snowflake_Extension
+        PRODUCT_BUNDLE_IDENTIFIER: "$(EXTENSION_BUNDLE_IDENTIFIER)"
+        INFOPLIST_FILE: SafariApp/Extension/Info.plist
+        CODE_SIGN_ENTITLEMENTS: SafariApp/Extension/SnowflakeExtension.entitlements
+        CODE_SIGN_STYLE: Automatic
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/../Frameworks"
+          - "@executable_path/../../../../Frameworks"
+    dependencies:
+      - sdk: SafariServices.framework
+
+  SnowflakeTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: SafariApp/Tests
+      - path: SafariApp/Extension/SafariWebExtensionHandler.swift
+    dependencies:
+      - target: Snowflake
+      - sdk: SafariServices.framework
+    settings:
+      base:
+        PRODUCT_NAME: SnowflakeTests
+        PRODUCT_BUNDLE_IDENTIFIER: "$(APP_BUNDLE_IDENTIFIER).Tests"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Snowflake.app/Contents/MacOS/Snowflake"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: YES

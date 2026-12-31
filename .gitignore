@@ -1,10 +1,17 @@
-# OSX
-#
+# macOS
 .DS_Store
 
-# Xcode
-#
+# Build outputs & working scratch
+dist/
+tmp/
 build/
+DerivedData/
+*.xcarchive
+*.dmg
+*.pkg
+*.zip
+
+# Xcode user state
 *.pbxuser
 !default.pbxuser
 *.mode1v3
@@ -13,61 +20,14 @@ build/
 !default.mode2v3
 *.perspectivev3
 !default.perspectivev3
-xcuserdata
+xcuserdata/
 *.xccheckout
 *.moved-aside
-DerivedData
 *.hmap
-*.ipa
 *.xcuserstate
-project.xcworkspace
-package-lock.json
+project.xcworkspace/
 
-# Android/IntelliJ
-#
-build/
-.idea
-.gradle
-local.properties
-*.iml
-.vscode
-
-# node.js
-#
+# Node / upstream Tor snowflake-webext checkout
 node_modules/
-.tmp/
-npm-debug.log
-yarn-error.log
-
-# BUCK
-buck-out/
-\.buckd/
-*.keystore
-
-# fastlane
-#
-# It is recommended to not store the screenshots in the git repo. Instead, use fastlane to re-generate the
-# screenshots whenever they are needed.
-# For more information about the recommended setup visit:
-# https://github.com/fastlane/fastlane/blob/master/fastlane/docs/Gitignore.md
-
-fastlane/report.xml
-fastlane/Preview.html
-fastlane/screenshots
-
-
-#added personally cuz of linux caching files
-/55e96e5581a23965923ee1f2e8820034**
-/haste-map*
-/react-native-package*
-/*.babelrc
-/*.swp
-/*.com
-/*.save
-
-# ignore media files
-media/*
-assets/images/users/
-
-# tor project repository
+package-lock.json
 src/

@@ -1,0 +1,92 @@
+{
+    "popupStatusOff": {
+        "message": "Snowflake är avstängd"
+    },
+    "popupEnabled": {
+        "message": "Aktiverad"
+    },
+    "popupDescOn": {
+        "message": "Antal användare som din Snowflake har hjälpt att kringgå censur under de senaste 24 timmarna: $1"
+    },
+    "popupRetry": {
+        "message": "Försök igen"
+    },
+    "popupRetrying": {
+        "message": "Försöker igen…"
+    },
+    "appDesc": {
+        "message": "Hjälp användare i censurerade länder att nå Tor-nätverket via din internetanslutning."
+    },
+    "popupLearnMore": {
+        "message": "Läs mer"
+    },
+    "popupStatusOn": {
+        "message": "Antal användare som för närvarande är anslutna: $1"
+    },
+    "popupStatusReady": {
+        "message": "Din Snowflake är redo att hjälpa användare att kringgå censur."
+    },
+    "popupWebRTCOff": {
+        "message": "WebRTC kunde inte identifieras."
+    },
+    "popupBridgeUnreachable": {
+        "message": "Det gick inte att ansluta till broreläet."
+    },
+    "popupRunInBackground": {
+        "message": "Fortsätt köra när webbläsaren är stängd"
+    },
+    "extensionOnboard": {
+        "message": "Tack för att du installerade webbläsartillägget Snowflake!"
+    },
+    "extensionOptout": {
+        "message": "Tillägget skickar endast den minsta mängd data som krävs för att fungera som Snowflake-proxy. Om du inte känner dig bekväm med den beskrivna dataöverföringen eller någon del av vår integritetspolicy rekommenderar vi att du tar bort Snowflake-tillägget."
+    },
+    "remove": {
+        "message": "Ta bort Snowflake-tillägget"
+    },
+    "consent": {
+        "message": "Jag samtycker"
+    },
+    "extensionConsent": {
+        "message": "För att tillhandahålla grundläggande funktioner skickar Snowflake-proxyer, som webbläsartillägget du har installerat, viss metadata om proxyns nätverkskonfiguration till Snowflake-förmedlaren. Metadatan omfattar endast proxyns IP-adress (din IP-adress), rapporterad NAT-typ, versionen av Snowflake-protokollet som proxyn kör, att proxyn är ett webbläsartillägg och antalet klienter som redan är anslutna till proxyn. Uppgifterna används endast för att upprätta anslutningar och skapa sammanställd statistik och lagras inte av förmedlaren. Läs vår <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">integritetspolicy</a> för mer information om vilka uppgifter vi samlar in och visar. När du är redo kan du godkänna att Snowflake-proxyn aktiveras genom att klicka på knappen nedan."
+    },
+    "popupNeedConsent": {
+        "message": "Godkänn integritetspolicyn innan du aktiverar Snowflake."
+    },
+    "consented": {
+        "message": "Allt är klart! Tack för att du driver en Snowflake-proxy!"
+    },
+    "popupConsent": {
+        "message": "Öppna samtyckessidan"
+    },
+    "badgeLocalStorageOff": {
+        "message": "Lokal lagring är inte aktiverad."
+    },
+    "volunteer": {
+        "message": "Du kan ansluta dig till tusentals volontärer världen över som har installerat och kör en Snowflake-proxy. Du behöver inte oroa dig för vilka webbplatser människor besöker via din proxy. Utåt syns IP-adressen för deras Tor-utgångsrelä, inte din adress."
+    },
+    "reportingBugs": {
+        "message": "Rapportera fel"
+    },
+    "fileBug": {
+        "message": "Om du får problem med Snowflake, oavsett om du använder eller driver en proxy, kan du skicka in en felrapport. Det kan göras på två sätt:"
+    },
+    "sharedAccount": {
+        "message": "Skicka in ett <a href=\"https://anonticket.onionize.space/\">anonymt ärende</a> genom att skapa en identifierare och logga in med den. Leta sedan upp Snowflake i <strong>listan över alla projekt</strong> och skapa ett nytt ärende."
+    },
+    "bugTracker": {
+        "message": "<a href=\"https://gitlab.onionize.space/\">Begär ett konto</a> på The Tor Projects GitLab och <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">skapa sedan ett nytt ärende</a> i Snowflake-projektet."
+    },
+    "descriptive": {
+        "message": "Beskriv problemet så utförligt som möjligt och bifoga gärna loggmeddelanden som hjälper oss att återskapa felet."
+    },
+    "faq": {
+        "message": "Få hjälp med Snowflake"
+    },
+    "support": {
+        "message": "Om du får problem när du försöker ansluta till Tor med Snowflake kan du kontakta Tors supportkanal på <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a>. Du kan också söka efter svar i <a href=\"https://support.torproject.org/censorship/\">Tors supportportal</a> och på <a href=\"https://forum.torproject.net/tag/snowflake\">Tor-forumet</a>."
+    },
+    "installExtension": {
+        "message": "Visste du att Snowflake-proxyer drivs helt av volontärer? En användare kopplas till en slumpmässigt vald proxy som drivs av en volontär som du. Installera och kör gärna en Snowflake-proxy om du vill hjälpa människor att kringgå censur. Det enda kravet är att internet i ditt land <strong>inte</strong> redan är kraftigt censurerat."
+    }
+}
