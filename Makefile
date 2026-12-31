@@ -2,7 +2,7 @@ SHELL := /bin/bash
 SIGN_MODE ?= developer-id
 ARCHS ?= arm64 x86_64
 
-.PHONY: help sync webext project test app dmg pkg dist appstore notarize verify clean
+.PHONY: help sync webext project test app dmg pkg dist appstore upload-appstore notarize verify clean
 
 help:
 	@echo "Snowflake for Safari — Build & Distribution Targets"
@@ -66,6 +66,9 @@ appstore:
 	SIGN_MODE=app-store ARCHS="$(ARCHS)" bash ./scripts/build-app.sh
 	SIGN_MODE=app-store bash ./scripts/package-pkg.sh
 	SIGN_MODE=app-store bash ./scripts/verify-artifacts.sh
+
+upload-appstore:
+	bash ./scripts/upload-appstore.sh
 
 notarize:
 	bash ./scripts/notarize.sh dist/Snowflake-*.dmg dist/Snowflake-*.pkg

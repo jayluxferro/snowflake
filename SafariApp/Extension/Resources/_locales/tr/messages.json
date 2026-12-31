@@ -1,92 +1,92 @@
 {
-    "appDesc": {
-        "message": "Sansür uygulanan ülkelerdeki kullanıcıların, ağ bağlantınızı kullanarak Tor ağına ulaşmasını sağlayın."
-    },
-    "popupEnabled": {
-        "message": "Etkin"
-    },
-    "popupRunInBackground": {
-        "message": "Tarayıcı kapatıldığında çalışmayı sürdürsün"
-    },
-    "popupLearnMore": {
-        "message": "Ayrıntılı bilgi alın"
-    },
-    "popupStatusOff": {
-        "message": "Snowflake kapalı"
-    },
-    "popupStatusOn": {
-        "message": "Şu anda bağlı olan kullanıcı sayısı: $1"
-    },
-    "popupStatusReady": {
-        "message": "Snowflake uygulamanız kullanıcıların sansürü aşmasına yardımcı olmaya hazır"
-    },
-    "popupWebRTCOff": {
-        "message": "WebRTC özelliği algılanamadı."
-    },
-    "popupBridgeUnreachable": {
-        "message": "Köprü ile bağlantı kurulamadı."
-    },
-    "popupDescOn": {
-        "message": "Snowflake uygulamanızın son 24 saatte sansürü aşmasına yardımcı olduğu kullanıcı sayısı: $1"
-    },
-    "popupRetry": {
-        "message": "Yeniden dene"
-    },
-    "popupRetrying": {
-        "message": "Yeniden deneniyor..."
-    },
-    "extensionOptout": {
-        "message": "Bu eklenti yalnızca Snowflake vekil sunucusu olarak çalışmak için gereken en az verileri iletir. Yukarıda belirtilen verilerin iletilmesinden veya gizlilik ilkemizin herhangi bir bölümünden rahatsız oluyorsanız Snowflake eklentisini kaldırmanızı öneririz."
-    },
-    "remove": {
-        "message": "Snowflake eklentisini kaldır"
-    },
-    "consent": {
-        "message": "Rızamı veriyorum"
-    },
-    "extensionOnboard": {
-        "message": "Snowflake İnternet eklentisini kurduğunuz için teşekkürler!"
-    },
-    "extensionConsent": {
-        "message": "Temel işlevselliği sağlamak için Snowflake vekil sunucuları (tarayıcınıza yüklediğiniz eklenti), Snowflake aracısına vekil sunucunun ağ kurulumu ile ilgili bazı üst veriler gönderir. Bu üst veriler kapsamlı olarak şunlardır: Vekil sunucunun IP adresi (IP adresiniz), bildirilen NAT türünüz, çalıştırdığınız Snowflake iletişim kuralının sürümü (proxy), vekil sunucunun (kurduğunuz eklentinin) bir internet eklentisi ve vekil sunucuya (kurduğunuz eklentiye) o anda bağlı olan istemcilerin sayısı. Bu veriler yalnızca bağlantının kurulması ve toplam istatistiklerin oluşturulması için kullanılır ve aracı üzerinde tutulmaz. Topladığımız ve gösterdiğimiz bilgiler ile ilgili ayrıntılı bilgi almak için <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">gizlilik ilkemizi</a> inceleyebilirsiniz. Hazır olduğunuzda aşağıdaki düğmeye tıklayarak Snowflake vekil sunucunuzun etkinleştirilmesine rızanızı verebilirsiniz."
-    },
-    "popupNeedConsent": {
-        "message": "Snowflake eklentisini etkinleştirmeden önce lütfen gizlilik ilkemize rıza verin."
-    },
-    "consented": {
-        "message": "Hazırsınız! Bir snowflake vekil sunucusu işlettiğiniz için teşekkür ederiz!"
-    },
-    "popupConsent": {
-        "message": "Rıza verme sayfasını aç"
-    },
-    "badgeLocalStorageOff": {
-        "message": "Yerel depolama alanı etkinleştirilmemiş."
-    },
-    "installExtension": {
-        "message": "Snowflake vekil sunucularının tamamının gönüllüler tarafından işletildiğini biliyor muydunuz? Başka bir deyişle, bir kullanıcı sizin gibi bir gönüllü tarafından işletilen rastgele bir Snowflake gönüllü vekil sunucusuna bağlanabilir! İnsanların sansürü aşmasına yardımcı olmak istiyorsanız, bir Snowflake vekil sunucusu kurup işletmeyi değerlendirin. Tek ön koşul, ülkenizdeki İnternet ağının zaten yoğun bir şekilde <strong>sansürlenmiyor</strong> olmasıdır."
-    },
-    "volunteer": {
-        "message": "Dünyanın dört bir yanında Snowflake vekil sunucusu kurmuş ve işleten binlerce gönüllüye katılabilirsiniz. İnsanların Snowflake vekil sunucunuz üzerinden hangi sitelere eriştiği konusunda endişelenmeniz gerekmez. Gezinme IP adresleri, vekil sunucunuzun IP adresi değil, Tor çıkış aktarıcılarının IP adresleri olarak görünür."
-    },
-    "reportingBugs": {
-        "message": "Hata bildirimi"
-    },
-    "fileBug": {
-        "message": "Kullanırken ya da işletirken Snowflake ile ilgili sorunlar yaşarsanız, hata bildiriminde bulunmanız iyi olur. Hata bildirimini iki şekilde gönderebilirsiniz:"
-    },
-    "sharedAccount": {
-        "message": "Bir kod üretip onunla oturum açarak <a href=\"https://anonticket.torproject.org/\">anonim bir destek kaydı</a> gönderebilirsiniz. Daha sonra <strong>tüm projeler listesine</strong> giderek Snowflake projesini bulun ve yeni bir sorun bildirin."
-    },
-    "bugTracker": {
-        "message": "Tor Project GitLab üzerinde <a href=\"https://anonticket.torproject.org/\">bir hesap açılmasını istedikten</a> sonra Snowflake projesinde <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">yeni bir sorun bildirebilirsiniz</a>."
-    },
-    "descriptive": {
-        "message": "Lütfen bildirim kaydında olabildiğince açıklayıcı olun ve yapabiliyorsanız hatayı yeniden oluşturmamıza yardımcı olabilecek günlük kayıtlarını ekleyin."
-    },
-    "faq": {
-        "message": "Snowflake kullanımı ile ilgili destek almak"
-    },
-    "support": {
-        "message": "Snowflake kullanarak Tor bağlantısı kurmaya çalışırken sorun yaşarsanız, Tor destek kanalına <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a> üzerinden ulaşabilirsiniz. Yanıt bulmak için <a href=\"https://support.torproject.org/censorship/\">Tor destek sitesi</a> ve <a href=\"https://forum.torproject.org/tag/snowflake\">Tor forumu</a> sitelerine de göz atabilirsiniz."
-    }
+  "appDesc": {
+    "message": "Sansür uygulanan ülkelerdeki kullanıcıların, ağ bağlantınızı kullanarak Tor ağına ulaşmasını sağlayın."
+  },
+  "popupEnabled": {
+    "message": "Etkin"
+  },
+  "popupRunInBackground": {
+    "message": "Tarayıcı kapatıldığında çalışmayı sürdürsün"
+  },
+  "popupLearnMore": {
+    "message": "Ayrıntılı bilgi alın"
+  },
+  "popupStatusOff": {
+    "message": "Snowflake kapalı"
+  },
+  "popupStatusOn": {
+    "message": "Şu anda bağlı olan kullanıcı sayısı: $1"
+  },
+  "popupStatusReady": {
+    "message": "Snowflake uygulamanız kullanıcıların sansürü aşmasına yardımcı olmaya hazır"
+  },
+  "popupWebRTCOff": {
+    "message": "WebRTC özelliği algılanamadı."
+  },
+  "popupBridgeUnreachable": {
+    "message": "Köprü ile bağlantı kurulamadı."
+  },
+  "popupDescOn": {
+    "message": "Snowflake uygulamanızın son 24 saatte sansürü aşmasına yardımcı olduğu kullanıcı sayısı: $1"
+  },
+  "popupRetry": {
+    "message": "Yeniden dene"
+  },
+  "popupRetrying": {
+    "message": "Yeniden deneniyor..."
+  },
+  "extensionOptout": {
+    "message": "Bu eklenti yalnızca Snowflake vekil sunucusu olarak çalışmak için gereken en az verileri iletir. Yukarıda belirtilen verilerin iletilmesinden veya gizlilik ilkemizin herhangi bir bölümünden rahatsız oluyorsanız Snowflake eklentisini kaldırmanızı öneririz."
+  },
+  "remove": {
+    "message": "Snowflake eklentisini kaldır"
+  },
+  "consent": {
+    "message": "Rızamı veriyorum"
+  },
+  "extensionOnboard": {
+    "message": "Snowflake İnternet eklentisini kurduğunuz için teşekkürler!"
+  },
+  "extensionConsent": {
+    "message": "Temel işlevselliği sağlamak için Snowflake vekil sunucuları (tarayıcınıza yüklediğiniz eklenti), Snowflake aracısına vekil sunucunun ağ kurulumu ile ilgili bazı üst veriler gönderir. Bu üst veriler kapsamlı olarak şunlardır: Vekil sunucunun IP adresi (IP adresiniz), bildirilen NAT türünüz, çalıştırdığınız Snowflake iletişim kuralının sürümü (proxy), vekil sunucunun (kurduğunuz eklentinin) bir internet eklentisi ve vekil sunucuya (kurduğunuz eklentiye) o anda bağlı olan istemcilerin sayısı. Bu veriler yalnızca bağlantının kurulması ve toplam istatistiklerin oluşturulması için kullanılır ve aracı üzerinde tutulmaz. Topladığımız ve gösterdiğimiz bilgiler ile ilgili ayrıntılı bilgi almak için <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">gizlilik ilkemizi</a> inceleyebilirsiniz. Hazır olduğunuzda aşağıdaki düğmeye tıklayarak Snowflake vekil sunucunuzun etkinleştirilmesine rızanızı verebilirsiniz."
+  },
+  "popupNeedConsent": {
+    "message": "Snowflake eklentisini etkinleştirmeden önce lütfen gizlilik ilkemize rıza verin."
+  },
+  "consented": {
+    "message": "Hazırsınız! Bir snowflake vekil sunucusu işlettiğiniz için teşekkür ederiz!"
+  },
+  "popupConsent": {
+    "message": "Rıza verme sayfasını aç"
+  },
+  "badgeLocalStorageOff": {
+    "message": "Yerel depolama alanı etkinleştirilmemiş."
+  },
+  "installExtension": {
+    "message": "Snowflake vekil sunucularının tamamının gönüllüler tarafından işletildiğini biliyor muydunuz? Başka bir deyişle, bir kullanıcı sizin gibi bir gönüllü tarafından işletilen rastgele bir Snowflake gönüllü vekil sunucusuna bağlanabilir! İnsanların sansürü aşmasına yardımcı olmak istiyorsanız, bir Snowflake vekil sunucusu kurup işletmeyi değerlendirin. Tek ön koşul, ülkenizdeki İnternet ağının zaten yoğun bir şekilde <strong>sansürlenmiyor</strong> olmasıdır."
+  },
+  "volunteer": {
+    "message": "Dünyanın dört bir yanında Snowflake vekil sunucusu kurmuş ve işleten binlerce gönüllüye katılabilirsiniz. İnsanların Snowflake vekil sunucunuz üzerinden hangi sitelere eriştiği konusunda endişelenmeniz gerekmez. Gezinme IP adresleri, vekil sunucunuzun IP adresi değil, Tor çıkış aktarıcılarının IP adresleri olarak görünür."
+  },
+  "reportingBugs": {
+    "message": "Hata bildirimi"
+  },
+  "fileBug": {
+    "message": "Kullanırken ya da işletirken Snowflake ile ilgili sorunlar yaşarsanız, hata bildiriminde bulunmanız iyi olur. Hata bildirimini iki şekilde gönderebilirsiniz:"
+  },
+  "sharedAccount": {
+    "message": "Bir kod üretip onunla oturum açarak <a href=\"https://anonticket.torproject.org/\">anonim bir destek kaydı</a> gönderebilirsiniz. Daha sonra <strong>tüm projeler listesine</strong> giderek Snowflake projesini bulun ve yeni bir sorun bildirin."
+  },
+  "bugTracker": {
+    "message": "Tor Project GitLab üzerinde <a href=\"https://anonticket.torproject.org/\">bir hesap açılmasını istedikten</a> sonra Snowflake projesinde <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">yeni bir sorun bildirebilirsiniz</a>."
+  },
+  "descriptive": {
+    "message": "Lütfen bildirim kaydında olabildiğince açıklayıcı olun ve yapabiliyorsanız hatayı yeniden oluşturmamıza yardımcı olabilecek günlük kayıtlarını ekleyin."
+  },
+  "faq": {
+    "message": "Snowflake kullanımı ile ilgili destek almak"
+  },
+  "support": {
+    "message": "Snowflake kullanarak Tor bağlantısı kurmaya çalışırken sorun yaşarsanız, Tor destek kanalına <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a> üzerinden ulaşabilirsiniz. Yanıt bulmak için <a href=\"https://support.torproject.org/censorship/\">Tor destek sitesi</a> ve <a href=\"https://forum.torproject.org/tag/snowflake\">Tor forumu</a> sitelerine de göz atabilirsiniz."
+  }
 }

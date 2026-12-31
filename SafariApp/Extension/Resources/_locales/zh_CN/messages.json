@@ -1,92 +1,92 @@
 {
-    "popupEnabled": {
-        "message": "启用"
-    },
-    "popupRunInBackground": {
-        "message": "关闭浏览器时保持运行"
-    },
-    "popupLearnMore": {
-        "message": "了解更多"
-    },
-    "popupStatusOff": {
-        "message": "Snowflake 已关闭"
-    },
-    "popupStatusOn": {
-        "message": "当前连接的用户数量：$1"
-    },
-    "popupWebRTCOff": {
-        "message": "未检测到 WebRTC 功能。"
-    },
-    "popupBridgeUnreachable": {
-        "message": "无法连接至网桥。"
-    },
-    "popupDescOn": {
-        "message": "在过去 24 小时内，你的 Snowflake 帮助多少人规避审查：$1"
-    },
-    "popupRetry": {
-        "message": "重试"
-    },
-    "popupRetrying": {
-        "message": "正在重试…"
-    },
-    "appDesc": {
-        "message": "利用你的网络连接，为遭受网络审查的用户提供访问 Tor 网络的方式。"
-    },
-    "popupStatusReady": {
-        "message": "你的 Snowflake 已准备就绪，可为用户规避审查提供帮助"
-    },
-    "consented": {
-        "message": "一切就绪！感谢您运行 snowflake 代理！"
-    },
-    "popupNeedConsent": {
-        "message": "在启用 Snowflake 之前，请同意我们的隐私政策。"
-    },
-    "extensionOptout": {
-        "message": "本附加组件仅传输 Snowflake 代理运行所需的最少数据。如果您对上述所列的数据感到不安，或对隐私政策的任何部分持有异议，建议您移除 Snowflake 附件组件。"
-    },
-    "remove": {
-        "message": "移除 Snowflake 附加组件"
-    },
-    "consent": {
-        "message": "我同意"
-    },
-    "extensionOnboard": {
-        "message": "感谢您安装 Snowflake Web 扩展！"
-    },
-    "extensionConsent": {
-        "message": "为了提供基本功能，Snowflake 代理（浏览器附加组件）向 Snowflake 中介服务器发送代理网络设置的相关元数据。这些元数据仅限于：代理 IP 地址（您的 IP 地址）、提交的 NAT 类型、代理的 Snowflake 协议版本、该代理为网页扩展，以及该代理的客户端数量。这些数据仅用于连接建立和统计汇总，并且不在中介服务器上存储。有关信息收集和展示的更多信息，请查看<a href=\"https://addons.mozilla.org/zh-CN/firefox/addon/torproject-snowflake/privacy\">隐私政策</a>。准备就绪之后，请点击下方按钮，同意并启用 Snowflake 代理。"
-    },
-    "popupConsent": {
-        "message": "打开同意页面"
-    },
-    "badgeLocalStorageOff": {
-        "message": "未启用本地存储。"
-    },
-    "installExtension": {
-        "message": "Snowflake 代理完全由志愿者运行。换句话说，用户随机匹配的 Snowflake 代理，由像你一样的志愿者运行！如果想帮助他人规避审查，请安装并运行 Snowflake 代理。唯一的先决条件是，你所在国家的网络<strong>未</strong>受到严重审查。"
-    },
-    "volunteer": {
-        "message": "加入社区，和世界各地成千上万的志愿者一起，安装并运行 Snowflake 代理。无需担心，用户通过你的 Snowflake 代理访问什么网站。他们浏览所用的可见 IP 地址是 Tor 出口节点，而不是你的 IP 地址。"
-    },
-    "reportingBugs": {
-        "message": "报告错误"
-    },
-    "fileBug": {
-        "message": "如果使用或运行 Snowflake 时遇到问题，请发送错误报告。可通过以下两种方式："
-    },
-    "sharedAccount": {
-        "message": "首先，生成标识符并登录系统，新建<a href=\"https://anonticket.torproject.org/\">匿名工单</a>。接着，在<strong>项目列表</strong>里找到 Snowflake 项目，并新建议题。"
-    },
-    "bugTracker": {
-        "message": "在 Tor Project 的 GitLab 上<a href=\"https://anonticket.torproject.org/\">申请账号</a>，然后在 Snowflake 项目中<a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">新建议题</a>。"
-    },
-    "descriptive": {
-        "message": "请在工单中详细说明你遇到的情况。如有可能，请提交日志信息，以便我们重现该错误。"
-    },
-    "faq": {
-        "message": "寻求有关 Snowflake 使用的支持"
-    },
-    "support": {
-        "message": "如果通过 Snowflake 连接 Tor 时出现问题，请在 <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a> 上可以找到 Tor 支持频道。也可通过浏览 <a href=\"https://support.torproject.org/censorship/\">Tor 支持门户</a>和 <a href=\"https://forum.torproject.org/tag/snowflake\">Tor 论坛</a>寻求答案。"
-    }
+  "popupEnabled": {
+    "message": "启用"
+  },
+  "popupRunInBackground": {
+    "message": "关闭浏览器时保持运行"
+  },
+  "popupLearnMore": {
+    "message": "了解更多"
+  },
+  "popupStatusOff": {
+    "message": "Snowflake 已关闭"
+  },
+  "popupStatusOn": {
+    "message": "当前连接的用户数量：$1"
+  },
+  "popupWebRTCOff": {
+    "message": "未检测到 WebRTC 功能。"
+  },
+  "popupBridgeUnreachable": {
+    "message": "无法连接至网桥。"
+  },
+  "popupDescOn": {
+    "message": "在过去 24 小时内，你的 Snowflake 帮助多少人规避审查：$1"
+  },
+  "popupRetry": {
+    "message": "重试"
+  },
+  "popupRetrying": {
+    "message": "正在重试…"
+  },
+  "appDesc": {
+    "message": "利用你的网络连接，为遭受网络审查的用户提供访问 Tor 网络的方式。"
+  },
+  "popupStatusReady": {
+    "message": "你的 Snowflake 已准备就绪，可为用户规避审查提供帮助"
+  },
+  "consented": {
+    "message": "一切就绪！感谢您运行 snowflake 代理！"
+  },
+  "popupNeedConsent": {
+    "message": "在启用 Snowflake 之前，请同意我们的隐私政策。"
+  },
+  "extensionOptout": {
+    "message": "本附加组件仅传输 Snowflake 代理运行所需的最少数据。如果您对上述所列的数据感到不安，或对隐私政策的任何部分持有异议，建议您移除 Snowflake 附件组件。"
+  },
+  "remove": {
+    "message": "移除 Snowflake 附加组件"
+  },
+  "consent": {
+    "message": "我同意"
+  },
+  "extensionOnboard": {
+    "message": "感谢您安装 Snowflake Web 扩展！"
+  },
+  "extensionConsent": {
+    "message": "为了提供基本功能，Snowflake 代理（浏览器附加组件）向 Snowflake 中介服务器发送代理网络设置的相关元数据。这些元数据仅限于：代理 IP 地址（您的 IP 地址）、提交的 NAT 类型、代理的 Snowflake 协议版本、该代理为网页扩展，以及该代理的客户端数量。这些数据仅用于连接建立和统计汇总，并且不在中介服务器上存储。有关信息收集和展示的更多信息，请查看<a href=\"https://addons.mozilla.org/zh-CN/firefox/addon/torproject-snowflake/privacy\">隐私政策</a>。准备就绪之后，请点击下方按钮，同意并启用 Snowflake 代理。"
+  },
+  "popupConsent": {
+    "message": "打开同意页面"
+  },
+  "badgeLocalStorageOff": {
+    "message": "未启用本地存储。"
+  },
+  "installExtension": {
+    "message": "Snowflake 代理完全由志愿者运行。换句话说，用户随机匹配的 Snowflake 代理，由像你一样的志愿者运行！如果想帮助他人规避审查，请安装并运行 Snowflake 代理。唯一的先决条件是，你所在国家的网络<strong>未</strong>受到严重审查。"
+  },
+  "volunteer": {
+    "message": "加入社区，和世界各地成千上万的志愿者一起，安装并运行 Snowflake 代理。无需担心，用户通过你的 Snowflake 代理访问什么网站。他们浏览所用的可见 IP 地址是 Tor 出口节点，而不是你的 IP 地址。"
+  },
+  "reportingBugs": {
+    "message": "报告错误"
+  },
+  "fileBug": {
+    "message": "如果使用或运行 Snowflake 时遇到问题，请发送错误报告。可通过以下两种方式："
+  },
+  "sharedAccount": {
+    "message": "首先，生成标识符并登录系统，新建<a href=\"https://anonticket.torproject.org/\">匿名工单</a>。接着，在<strong>项目列表</strong>里找到 Snowflake 项目，并新建议题。"
+  },
+  "bugTracker": {
+    "message": "在 Tor Project 的 GitLab 上<a href=\"https://anonticket.torproject.org/\">申请账号</a>，然后在 Snowflake 项目中<a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">新建议题</a>。"
+  },
+  "descriptive": {
+    "message": "请在工单中详细说明你遇到的情况。如有可能，请提交日志信息，以便我们重现该错误。"
+  },
+  "faq": {
+    "message": "寻求有关 Snowflake 使用的支持"
+  },
+  "support": {
+    "message": "如果通过 Snowflake 连接 Tor 时出现问题，请在 <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a> 上可以找到 Tor 支持频道。也可通过浏览 <a href=\"https://support.torproject.org/censorship/\">Tor 支持门户</a>和 <a href=\"https://forum.torproject.org/tag/snowflake\">Tor 论坛</a>寻求答案。"
+  }
 }

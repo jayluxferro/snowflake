@@ -105,6 +105,32 @@ final class SnowflakeTests: XCTestCase {
                 )
             }
         }
+
+        // Regression test: App Store Connect requires every locale's appDesc <= 112 UTF-16 chars.
+        let localesURL = resourcesURL.appendingPathComponent("_locales")
+        let localeDirs = try FileManager.default.contentsOfDirectory(
+            at: localesURL,
+            includingPropertiesForKeys: nil,
+            options: [.skipsHiddenFiles]
+        )
+        XCTAssertGreaterThanOrEqual(localeDirs.count, 30)
+        for localeDir in localeDirs {
+            let messagesURL = localeDir.appendingPathComponent("messages.json")
+            let messagesData = try Data(contentsOf: messagesURL)
+            let messages = try XCTUnwrap(
+                try JSONSerialization.jsonObject(with: messagesData) as? [String: Any],
+                "Invalid messages.json in \(localeDir.lastPathComponent)"
+            )
+            let appDesc = try XCTUnwrap(
+                (messages["appDesc"] as? [String: Any])?["message"] as? String,
+                "Missing appDesc.message in \(localeDir.lastPathComponent)"
+            )
+            XCTAssertLessThanOrEqual(
+                appDesc.utf16.count,
+                112,
+                "Locale \(localeDir.lastPathComponent) appDesc exceeds 112-char App Store limit (\(appDesc.utf16.count))"
+            )
+        }
     }
 
     func testWebExtensionHandlerPayloadHandlesAllInputShapes() {

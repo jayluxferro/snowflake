@@ -60,6 +60,7 @@ Release artifacts are written to `dist/`:
 | `make pkg` | Build & sign `dist/Snowflake-<version>.pkg` |
 | `make dist` | Run `app` → `dmg` → `pkg` → `verify` |
 | `make appstore` | Build & sign for Mac App Store (`Apple Distribution` + `3rd Party Mac Developer Installer`) |
+| `make upload-appstore` | Archive Universal Release and upload directly to App Store Connect |
 | `make verify` | Verify architectures, strict deep code signatures, entitlements, locales, JS syntax, DMG, and PKG |
 | `make clean` | Remove `dist/` and `tmp/` |
 

@@ -1,92 +1,92 @@
 {
-    "popupBridgeUnreachable": {
-        "message": "Nu s-a putut conecta la punte."
-    },
-    "popupStatusReady": {
-        "message": "Snowflake de pe dispozitivul dvs. este gata să ajute utilizatorii să ocolească cenzura"
-    },
-    "popupWebRTCOff": {
-        "message": "Funcția WebRTC nu este detectată."
-    },
-    "appDesc": {
-        "message": "Permiteți utilizatorilor din țările cenzurate să vă folosească conexiunea la rețea pentru a permite acces la rețeaua Tor."
-    },
-    "popupEnabled": {
-        "message": "Activat"
-    },
-    "popupLearnMore": {
-        "message": "Află mai mult"
-    },
-    "popupStatusOff": {
-        "message": "Snowflake este închis"
-    },
-    "popupStatusOn": {
-        "message": "Numărul de utilzatori conectați în prezent: $1"
-    },
-    "popupDescOn": {
-        "message": "Numărul de utilizatori pe care Snowflake de pe dispozitivul dvs. i-a ajutat să ocolească cenzura în ultimile 24 de ore: $1"
-    },
-    "popupRetry": {
-        "message": "Încearcă din nou"
-    },
-    "popupRetrying": {
-        "message": "Reîncercare..."
-    },
-    "popupRunInBackground": {
-        "message": "Keep running when the browser is closed"
-    },
-    "extensionOptout": {
-        "message": "This addon only transmits the minimal amount of data required to perform as a Snowflake proxy. If you are uncomfortable with the transmission of data enumerated above or with any part of our privacy policy, we recommend you remove the Snowflake addon."
-    },
-    "remove": {
-        "message": "Remove the Snowflake addon"
-    },
-    "consent": {
-        "message": "I consent"
-    },
-    "extensionOnboard": {
-        "message": "Thank you for installing the Snowflake web extension!"
-    },
-    "extensionConsent": {
-        "message": "Pentru funcționalități de bază, proxy-urile Snowflake (suplimentul instalat în browser) trimit niște metadate către brokerul Snowflake despre configurarea rețelei de proxy. Aceste metadate sunt, exhaustiv: adresa IP a proxy-ului (adresa dvs. IP), tipul NAT declarat, versiunea protocolului snowflake pe care o rulați (o rulează proxy-ul), faptul că proxy-ul (suplimentul instalat) este o extensie web și numărul de clienți deja conectați la proxy (suplimentul instalat). Aceste date sunt folosite numai pentru stabilirea conexiunii și statistici agregate și nu vine stocat la broker. Citiți <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">Politica de confidențialitate</a> pentru mai multe detalii despre informațiile pe care le colectăm și afișăm. Când sunteți gata, puteți consimți activarea proxy-ului Snowflake dând clic pe butonul de mai jos."
-    },
-    "popupNeedConsent": {
-        "message": "Please consent to our privacy policy before enabling Snowflake."
-    },
-    "consented": {
-        "message": "You're all set! Thank you for running a snowflake proxy!"
-    },
-    "popupConsent": {
-        "message": "Open consent page"
-    },
-    "badgeLocalStorageOff": {
-        "message": "Local storage is not enabled."
-    },
-    "volunteer": {
-        "message": "Vă puteți alătura miilor de voluntari din întreaga lume care au un proxy Snowflake instalat și rulat. Nu este nevoie să vă faceți griji cu privire la site-urile web pe care oamenii le accesează prin proxy-ul dumneavoastră Snowflake. Adresa lor IP de navigare vizibilă se va potrivi cu nodul lor de ieșire Tor, nu cu al tău."
-    },
-    "reportingBugs": {
-        "message": "Raportarea erorilor"
-    },
-    "fileBug": {
-        "message": "Dacă întâmpinați probleme cu Snowflake - indiferent dacă îl utilizați sau îl executați -, vă rugăm să luați în considerare depunerea unui raport de eroare. Există două moduri de a trimite un raport de eroare:"
-    },
-    "sharedAccount": {
-        "message": "Scrieți un <a href=\"https://anonticket.onionize.space/\">bilet anonim</a> prin generarea unui identificator și conectarea cu acesta. Apoi, găsiți proiectul Snowflake în <strong>lista tuturor proiectelor</strong> și creați o nouă problemă."
-    },
-    "bugTracker": {
-        "message": "<a href=\"https://gitlab.onionize.space/\">Solicitați un cont</a> la Tor Project pe GitLab, apoi <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">deschideți o nouă problemă</a> în proiectul Snowflake."
-    },
-    "descriptive": {
-        "message": "Vă rugăm să încercați să dați o descriere cât mai detaliată posibil în tichet și, dacă este posibil, să includeți mesajele de jurnal, care ne vor ajuta să reproducem eroarea."
-    },
-    "faq": {
-        "message": "Căutăm asistență pentru utilizarea Snowflake"
-    },
-    "support": {
-        "message": "Dacă întâmpinați probleme în timp ce încercați să vă conectați la Tor folosind Snowflake, canalul de suport Tor poate fi accesat prin <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a>. De asemenea, puteți naviga pe <a href=\"https://support.torproject.org/censorship/\">portalul de suport Tor</a> și pe <a href=\"https://forum.torproject.org/tag/snowflake\">forumul Tor</a> pentru răspunsuri."
-    },
-    "installExtension": {
-        "message": "Știați că proxy-urile Snowflake sunt operate în întregime de voluntari? Cu alte cuvinte, un utilizator este corelat cu un proxy voluntar aleatoriu de Snowflake, care este operat de un voluntar ca tine! Deci, dacă doriți să ajutați oamenii să ocolească cenzura, luați în considerare instalarea și rularea unui proxy Snowflake. Singura condiție prealabilă este ca internetul din țara dvs. să <strong>nu</strong> fie deja cenzurat masiv."
-    }
+  "popupBridgeUnreachable": {
+    "message": "Nu s-a putut conecta la punte."
+  },
+  "popupStatusReady": {
+    "message": "Snowflake de pe dispozitivul dvs. este gata să ajute utilizatorii să ocolească cenzura"
+  },
+  "popupWebRTCOff": {
+    "message": "Funcția WebRTC nu este detectată."
+  },
+  "appDesc": {
+    "message": "Permiteți utilizatorilor din țările cenzurate să vă folosească conexiunea la rețea pentru a permite acces la…"
+  },
+  "popupEnabled": {
+    "message": "Activat"
+  },
+  "popupLearnMore": {
+    "message": "Află mai mult"
+  },
+  "popupStatusOff": {
+    "message": "Snowflake este închis"
+  },
+  "popupStatusOn": {
+    "message": "Numărul de utilzatori conectați în prezent: $1"
+  },
+  "popupDescOn": {
+    "message": "Numărul de utilizatori pe care Snowflake de pe dispozitivul dvs. i-a ajutat să ocolească cenzura în ultimile 24 de ore: $1"
+  },
+  "popupRetry": {
+    "message": "Încearcă din nou"
+  },
+  "popupRetrying": {
+    "message": "Reîncercare..."
+  },
+  "popupRunInBackground": {
+    "message": "Keep running when the browser is closed"
+  },
+  "extensionOptout": {
+    "message": "This addon only transmits the minimal amount of data required to perform as a Snowflake proxy. If you are uncomfortable with the transmission of data enumerated above or with any part of our privacy policy, we recommend you remove the Snowflake addon."
+  },
+  "remove": {
+    "message": "Remove the Snowflake addon"
+  },
+  "consent": {
+    "message": "I consent"
+  },
+  "extensionOnboard": {
+    "message": "Thank you for installing the Snowflake web extension!"
+  },
+  "extensionConsent": {
+    "message": "Pentru funcționalități de bază, proxy-urile Snowflake (suplimentul instalat în browser) trimit niște metadate către brokerul Snowflake despre configurarea rețelei de proxy. Aceste metadate sunt, exhaustiv: adresa IP a proxy-ului (adresa dvs. IP), tipul NAT declarat, versiunea protocolului snowflake pe care o rulați (o rulează proxy-ul), faptul că proxy-ul (suplimentul instalat) este o extensie web și numărul de clienți deja conectați la proxy (suplimentul instalat). Aceste date sunt folosite numai pentru stabilirea conexiunii și statistici agregate și nu vine stocat la broker. Citiți <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">Politica de confidențialitate</a> pentru mai multe detalii despre informațiile pe care le colectăm și afișăm. Când sunteți gata, puteți consimți activarea proxy-ului Snowflake dând clic pe butonul de mai jos."
+  },
+  "popupNeedConsent": {
+    "message": "Please consent to our privacy policy before enabling Snowflake."
+  },
+  "consented": {
+    "message": "You're all set! Thank you for running a snowflake proxy!"
+  },
+  "popupConsent": {
+    "message": "Open consent page"
+  },
+  "badgeLocalStorageOff": {
+    "message": "Local storage is not enabled."
+  },
+  "volunteer": {
+    "message": "Vă puteți alătura miilor de voluntari din întreaga lume care au un proxy Snowflake instalat și rulat. Nu este nevoie să vă faceți griji cu privire la site-urile web pe care oamenii le accesează prin proxy-ul dumneavoastră Snowflake. Adresa lor IP de navigare vizibilă se va potrivi cu nodul lor de ieșire Tor, nu cu al tău."
+  },
+  "reportingBugs": {
+    "message": "Raportarea erorilor"
+  },
+  "fileBug": {
+    "message": "Dacă întâmpinați probleme cu Snowflake - indiferent dacă îl utilizați sau îl executați -, vă rugăm să luați în considerare depunerea unui raport de eroare. Există două moduri de a trimite un raport de eroare:"
+  },
+  "sharedAccount": {
+    "message": "Scrieți un <a href=\"https://anonticket.onionize.space/\">bilet anonim</a> prin generarea unui identificator și conectarea cu acesta. Apoi, găsiți proiectul Snowflake în <strong>lista tuturor proiectelor</strong> și creați o nouă problemă."
+  },
+  "bugTracker": {
+    "message": "<a href=\"https://gitlab.onionize.space/\">Solicitați un cont</a> la Tor Project pe GitLab, apoi <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">deschideți o nouă problemă</a> în proiectul Snowflake."
+  },
+  "descriptive": {
+    "message": "Vă rugăm să încercați să dați o descriere cât mai detaliată posibil în tichet și, dacă este posibil, să includeți mesajele de jurnal, care ne vor ajuta să reproducem eroarea."
+  },
+  "faq": {
+    "message": "Căutăm asistență pentru utilizarea Snowflake"
+  },
+  "support": {
+    "message": "Dacă întâmpinați probleme în timp ce încercați să vă conectați la Tor folosind Snowflake, canalul de suport Tor poate fi accesat prin <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a>. De asemenea, puteți naviga pe <a href=\"https://support.torproject.org/censorship/\">portalul de suport Tor</a> și pe <a href=\"https://forum.torproject.org/tag/snowflake\">forumul Tor</a> pentru răspunsuri."
+  },
+  "installExtension": {
+    "message": "Știați că proxy-urile Snowflake sunt operate în întregime de voluntari? Cu alte cuvinte, un utilizator este corelat cu un proxy voluntar aleatoriu de Snowflake, care este operat de un voluntar ca tine! Deci, dacă doriți să ajutați oamenii să ocolească cenzura, luați în considerare instalarea și rularea unui proxy Snowflake. Singura condiție prealabilă este ca internetul din țara dvs. să <strong>nu</strong> fie deja cenzurat masiv."
+  }
 }

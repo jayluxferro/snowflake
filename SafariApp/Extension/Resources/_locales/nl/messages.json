@@ -1,92 +1,92 @@
 {
-    "popupDescOn": {
-        "message": "Aantal gebruikers die dankzij uw Snowflake de afgelopen 24 uur censuur hebben kunnen omzeilen: $1"
-    },
-    "popupEnabled": {
-        "message": "Ingeschakeld"
-    },
-    "popupLearnMore": {
-        "message": "Meer info"
-    },
-    "popupStatusOff": {
-        "message": "Snowflake staat uit"
-    },
-    "popupStatusOn": {
-        "message": "Aantal momenteel verbonden gebruikers: $1"
-    },
-    "popupStatusReady": {
-        "message": "Uw Snowflake kan nu gebruikers helpen censuur te omzeilen"
-    },
-    "popupWebRTCOff": {
-        "message": "WebRTC-functie is niet gedetecteerd."
-    },
-    "popupBridgeUnreachable": {
-        "message": "Kon geen verbinding maken met de brug."
-    },
-    "popupRetry": {
-        "message": "Opnieuw proberen"
-    },
-    "popupRetrying": {
-        "message": "Opnieuw proberen..."
-    },
-    "appDesc": {
-        "message": "Sta gebruikers in gecensureerde landen toe om je netwerkverbinding te gebruiken om toegang te krijgen tot het Tor-netwerk."
-    },
-    "popupRunInBackground": {
-        "message": "Blijf draaien als de browser is afgesloten"
-    },
-    "extensionOptout": {
-        "message": "Deze extensie stuurt enkel de minimale hoeveelheid data door die nodig is om te functioneren als Snowflake proxy. Indien u bedenkingen heeft bij de verzending van de hierboven opgelijste data, of met een onderdeel van ons privacybeleid, raden we u aan de Snowflake extensie te verwijderen."
-    },
-    "remove": {
-        "message": "De Snowflake extensie verwijderen"
-    },
-    "consent": {
-        "message": "Ik ga akkoord"
-    },
-    "extensionOnboard": {
-        "message": "Bedankt voor het installeren van de Snowflake web extensie!"
-    },
-    "extensionConsent": {
-        "message": "Om basisfunctionaliteit te voorzien sturen Snowflake proxies (de extensie die u in uw browser installeerde) bepaalde metadata over de netwerkconfiguratie van de proxy naar de Snowflake broker. De volgende items is het totaal van de gestuurde metadata: het IP adres van de proxy (uw IP adres), uw type van NAT, de versie van het Snowflake protocol dat uw proxy aanbiedt, het feit dat de proxy (de extensie die u heeft geïnstalleerd) een web extensie is, en het aantal gebruikers die verbonden zijn met de proxy (met de extensie die u heeft geïnstalleerd). Deze metadata wordt uitsluitend gebruikt om de verbinding op te bouwen en geaggregeerde statistieken aan te maken, en wordt niet opgeslagen in de broker. Gelieve ons <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">privacybeleid</a> de lezen voor meer details over welke informatie we verzamelen en publiceren. Wanneer u er klaar voor bent, kan u toestemming verlenen om uw Snowflake proxy te activeren door op de knop hieronder te klikken."
-    },
-    "popupNeedConsent": {
-        "message": "Gelieve akkoord te gaan met ons privacybeleid voordat u Snowflake inschakelt."
-    },
-    "consented": {
-        "message": "Helemaal klaar! Bedankt om een snowflake proxy te draaien!"
-    },
-    "popupConsent": {
-        "message": "Open de toestemmingspagina"
-    },
-    "badgeLocalStorageOff": {
-        "message": "Lokale opslag is niet ingeschakeld."
-    },
-    "installExtension": {
-        "message": "Wist je dat Snowflake-proxies volledig beheerd worden door vrijwilligers? In andere woorden wordt een gebruiker gekoppeld aan een willekeurige vrijwillige-Snowflake-proxy die wordt gedraaid door een vrijwilliger zoals jij! Dus als je mensen wilt helpen censuur te passeren, overweeg dan een Snowflake-proxy te installeren en draaien. De enige voorwaarde is dat het internet in jouw land <strong>niet</strong> al hevig gecensureerd is."
-    },
-    "volunteer": {
-        "message": "Je kunt meedoen met duizenden vrijwilligers over de hele wereld die een Snowflake-proxy hebben geïnstalleerd en draaien. Er is geen reden om je zorgen te maken welke websites mensen bezoeken via jouw Snowflake-proxy. Hun zichtbare browse-IP-adres zal overeenkomen met hun Tor-uitgangsnode, niet dat van jou."
-    },
-    "reportingBugs": {
-        "message": "Bugs melden"
-    },
-    "fileBug": {
-        "message": "Als je problemen tegenkomt met Snowflake - of je deze nu gebruikt of draait -, overweeg dan een foutrapport in te sturen. · · Er zijn twee manieren om een foutrapport in te dienen:"
-    },
-    "sharedAccount": {
-        "message": "Dien een <a href=\"https://anonticket.onionize.space/\">anoniem ticket</a> in door een identifier te genereren en daarmee in te loggen. Vind daarna het Snowflake-project in de <strong>Lijst van alle projecten</strong> en maak een nieuw issue."
-    },
-    "bugTracker": {
-        "message": "<a href=\"https://gitlab.onionize.space/\">Vraag een account aan</a> bij het Tor Project GitLab, <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">open daarna een nieuwe issue</a> in het Snowflake-project."
-    },
-    "descriptive": {
-        "message": "Probeer zo uitvoerig mogelijk te zijn in uw ticket en sluit zo mogelijk logboekberichten bij die ons kunnen helpen de bug te reproduceren."
-    },
-    "faq": {
-        "message": "Ondersteuning zoeken met gebruik van Snowflake"
-    },
-    "support": {
-        "message": "Als je problemen tegenkomt terwijl je probeert te verbinden met Tor via Snowflake, kan het Tor-ondersteuningskanaal bereikt worden op <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a>. Je kunt ook bladeren door het <a href=\"https://support.torproject.org/censorship/\">Tor Ondersteuningsportaal</a> en het <a href=\"https://forum.torproject.org/tag/snowflake\">Tor Forum</a> naar antwoorden."
-    }
+  "popupDescOn": {
+    "message": "Aantal gebruikers die dankzij uw Snowflake de afgelopen 24 uur censuur hebben kunnen omzeilen: $1"
+  },
+  "popupEnabled": {
+    "message": "Ingeschakeld"
+  },
+  "popupLearnMore": {
+    "message": "Meer info"
+  },
+  "popupStatusOff": {
+    "message": "Snowflake staat uit"
+  },
+  "popupStatusOn": {
+    "message": "Aantal momenteel verbonden gebruikers: $1"
+  },
+  "popupStatusReady": {
+    "message": "Uw Snowflake kan nu gebruikers helpen censuur te omzeilen"
+  },
+  "popupWebRTCOff": {
+    "message": "WebRTC-functie is niet gedetecteerd."
+  },
+  "popupBridgeUnreachable": {
+    "message": "Kon geen verbinding maken met de brug."
+  },
+  "popupRetry": {
+    "message": "Opnieuw proberen"
+  },
+  "popupRetrying": {
+    "message": "Opnieuw proberen..."
+  },
+  "appDesc": {
+    "message": "Sta gebruikers in gecensureerde landen toe om je netwerkverbinding te gebruiken om toegang te krijgen tot het…"
+  },
+  "popupRunInBackground": {
+    "message": "Blijf draaien als de browser is afgesloten"
+  },
+  "extensionOptout": {
+    "message": "Deze extensie stuurt enkel de minimale hoeveelheid data door die nodig is om te functioneren als Snowflake proxy. Indien u bedenkingen heeft bij de verzending van de hierboven opgelijste data, of met een onderdeel van ons privacybeleid, raden we u aan de Snowflake extensie te verwijderen."
+  },
+  "remove": {
+    "message": "De Snowflake extensie verwijderen"
+  },
+  "consent": {
+    "message": "Ik ga akkoord"
+  },
+  "extensionOnboard": {
+    "message": "Bedankt voor het installeren van de Snowflake web extensie!"
+  },
+  "extensionConsent": {
+    "message": "Om basisfunctionaliteit te voorzien sturen Snowflake proxies (de extensie die u in uw browser installeerde) bepaalde metadata over de netwerkconfiguratie van de proxy naar de Snowflake broker. De volgende items is het totaal van de gestuurde metadata: het IP adres van de proxy (uw IP adres), uw type van NAT, de versie van het Snowflake protocol dat uw proxy aanbiedt, het feit dat de proxy (de extensie die u heeft geïnstalleerd) een web extensie is, en het aantal gebruikers die verbonden zijn met de proxy (met de extensie die u heeft geïnstalleerd). Deze metadata wordt uitsluitend gebruikt om de verbinding op te bouwen en geaggregeerde statistieken aan te maken, en wordt niet opgeslagen in de broker. Gelieve ons <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">privacybeleid</a> de lezen voor meer details over welke informatie we verzamelen en publiceren. Wanneer u er klaar voor bent, kan u toestemming verlenen om uw Snowflake proxy te activeren door op de knop hieronder te klikken."
+  },
+  "popupNeedConsent": {
+    "message": "Gelieve akkoord te gaan met ons privacybeleid voordat u Snowflake inschakelt."
+  },
+  "consented": {
+    "message": "Helemaal klaar! Bedankt om een snowflake proxy te draaien!"
+  },
+  "popupConsent": {
+    "message": "Open de toestemmingspagina"
+  },
+  "badgeLocalStorageOff": {
+    "message": "Lokale opslag is niet ingeschakeld."
+  },
+  "installExtension": {
+    "message": "Wist je dat Snowflake-proxies volledig beheerd worden door vrijwilligers? In andere woorden wordt een gebruiker gekoppeld aan een willekeurige vrijwillige-Snowflake-proxy die wordt gedraaid door een vrijwilliger zoals jij! Dus als je mensen wilt helpen censuur te passeren, overweeg dan een Snowflake-proxy te installeren en draaien. De enige voorwaarde is dat het internet in jouw land <strong>niet</strong> al hevig gecensureerd is."
+  },
+  "volunteer": {
+    "message": "Je kunt meedoen met duizenden vrijwilligers over de hele wereld die een Snowflake-proxy hebben geïnstalleerd en draaien. Er is geen reden om je zorgen te maken welke websites mensen bezoeken via jouw Snowflake-proxy. Hun zichtbare browse-IP-adres zal overeenkomen met hun Tor-uitgangsnode, niet dat van jou."
+  },
+  "reportingBugs": {
+    "message": "Bugs melden"
+  },
+  "fileBug": {
+    "message": "Als je problemen tegenkomt met Snowflake - of je deze nu gebruikt of draait -, overweeg dan een foutrapport in te sturen. · · Er zijn twee manieren om een foutrapport in te dienen:"
+  },
+  "sharedAccount": {
+    "message": "Dien een <a href=\"https://anonticket.onionize.space/\">anoniem ticket</a> in door een identifier te genereren en daarmee in te loggen. Vind daarna het Snowflake-project in de <strong>Lijst van alle projecten</strong> en maak een nieuw issue."
+  },
+  "bugTracker": {
+    "message": "<a href=\"https://gitlab.onionize.space/\">Vraag een account aan</a> bij het Tor Project GitLab, <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">open daarna een nieuwe issue</a> in het Snowflake-project."
+  },
+  "descriptive": {
+    "message": "Probeer zo uitvoerig mogelijk te zijn in uw ticket en sluit zo mogelijk logboekberichten bij die ons kunnen helpen de bug te reproduceren."
+  },
+  "faq": {
+    "message": "Ondersteuning zoeken met gebruik van Snowflake"
+  },
+  "support": {
+    "message": "Als je problemen tegenkomt terwijl je probeert te verbinden met Tor via Snowflake, kan het Tor-ondersteuningskanaal bereikt worden op <a href=\"https://t.me/TorProjectSupportBot\">Telegram</a>. Je kunt ook bladeren door het <a href=\"https://support.torproject.org/censorship/\">Tor Ondersteuningsportaal</a> en het <a href=\"https://forum.torproject.org/tag/snowflake\">Tor Forum</a> naar antwoorden."
+  }
 }

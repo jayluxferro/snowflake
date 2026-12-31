@@ -1,92 +1,92 @@
 {
-    "appDesc": {
-        "message": "Umožněte uživatelům v cenzurovaných zemích používat vaše síťové připojení pro přístup k síti Tor."
-    },
-    "popupWebRTCOff": {
-        "message": "WebRTC rozšíření nebylo detekováno."
-    },
-    "popupBridgeUnreachable": {
-        "message": "Nelze se připojit k mostu."
-    },
-    "popupDescOn": {
-        "message": "Počet uživatelů, kterým pomohl váš Snowflake obejít cenzuru za posledních 24 hodin: $1"
-    },
-    "popupRetry": {
-        "message": "Opakovat"
-    },
-    "popupRetrying": {
-        "message": "Opakování ..."
-    },
-    "popupEnabled": {
-        "message": "Zapnuto"
-    },
-    "popupLearnMore": {
-        "message": "Zjistit více"
-    },
-    "popupStatusOff": {
-        "message": "Snowflake je vypnutý"
-    },
-    "popupStatusOn": {
-        "message": "Počet momentálně připojených uživatelů:$1"
-    },
-    "popupStatusReady": {
-        "message": "Váš Snowflake je připraven pomáhat uživatelům obejít cenzuru"
-    },
-    "popupRunInBackground": {
-        "message": "Pokračovat v běhu po zavření prohlížeče"
-    },
-    "extensionOnboard": {
-        "message": "Děkujeme za instalaci webového rozšíření Snowflake!"
-    },
-    "consent": {
-        "message": "Souhlasím"
-    },
-    "extensionOptout": {
-        "message": "Tento doplněk přenáší jen minimální množství dat nutných k fungování jako Snowflake proxy. Pokud nesouhlasíte s přenosem dat uvedených výše, nebo s jakoukoli částí našich zásad ochrany soukromí, doporučujeme vám odebrat doplněk Snowflake."
-    },
-    "remove": {
-        "message": "Odebrat doplněk Snowflake"
-    },
-    "extensionConsent": {
-        "message": "Kvůli zajištění základní funkčnosti, Snowflake proxy (doplněk, který jste nainstalovali do vašeho prohlížeče) odesílají Snowflake brokerovi některá metadata o síťovém nastavení proxy. Tato metadata jsou: IP adresa proxy (vaše IP adresa), vámi hlášený typ NAT, verze snowflake protokolu který vy (proxy) používáte, fakt že proxy (doplněk, který jste nainstalovali) je webovým rozšířením a počet klientů již připojených k proxy (k vámi nainstalovanému doplňku). Tato data jsou použita pouze k navázání připojení a ke shromáždění statistiky a nejsou uložena u brokera. Prosím, podívejte se na naše <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">zásady ochrany soukromí</a> pro podrobnosti k informacím, které sbíráme a zobrazujeme. Až budete připraveni, můžete souhlasit a zapnout vaší Snowflake proxy kliknutím na tlačítko níže."
-    },
-    "popupNeedConsent": {
-        "message": "Před zapnutím Snowflake prosím vyjádřete souhlas s našimi zásadami ochrany soukromí."
-    },
-    "consented": {
-        "message": "Vše je připraveno! Děkujeme, že provozujete snowflake proxy!"
-    },
-    "popupConsent": {
-        "message": "Otevřít stránku souhlasu"
-    },
-    "badgeLocalStorageOff": {
-        "message": "Místní úložiště není zapnuto."
-    },
-    "installExtension": {
-        "message": "Věděli jste, že Snowflake proxy jsou provozovány výhradně dobrovolníky? Jinak řečeno, uživateli je přiřazeno náhodné Snowflake proxy, které provozuje dobrovolník, jako jste vy! Pokud tedy chcete lidem pomoci obejít cenzuru, zvažte nainstalování a provozování Snowflake proxy. Jedinou podmínkou je, aby internet ve vaší zemi nebyl <strong>silně cenzurován</strong>."
-    },
-    "volunteer": {
-        "message": "Můžete se připojit k tisícům dobrovolníků z celého světa, kteří mají nainstalovaný a spuštěný proxy server Snowflake. Nemusíte si dělat starosti s tím, na které webové stránky lidé přistupují prostřednictvím vašeho proxy serveru Snowflake. Jejich viditelná IP adresa při prohlížení bude odpovídat jejich výstupnímu uzlu Tor, nikoliv vaší."
-    },
-    "reportingBugs": {
-        "message": "Hlášení chyb"
-    },
-    "fileBug": {
-        "message": "Pokud se setkáte s problémy s aplikací Snowflake - ať už ji používáte, nebo ji spouštíte - zvažte nahlášení chyby.  Existují dva způsoby, jak podat hlášení o chybě:"
-    },
-    "sharedAccount": {
-        "message": "Vytvořte <a href=\"https://anonticket.torproject.org/\">anonymní požadavek na podporu</a> vygenerováním identifikátoru a přihlášením se pomocí něj. Poté najděte projekt Snowflake v <strong>Seznamu všech projektů</strong> a vytvořte nový požadavek."
-    },
-    "bugTracker": {
-        "message": "<a href=\"https://anonticket.torproject.org/\">Požádejte o účet </a> na GitLabu projektu Tor, potom <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">otevřete nový požadavek</a> v projektu Snowflake."
-    },
-    "descriptive": {
-        "message": "Popište prosím svůj problém co nejpodrobněji a, pokud je to možné, připojte i zprávy z logů, které nám pomohou bug reprodukovat."
-    },
-    "faq": {
-        "message": "Hledám podporu s používáním Snowflake"
-    },
-    "support": {
-        "message": "Pokud se při pokusu o připojení k síti Tor pomocí Snowflake setkáte s problémy, kanál podpory Tor je dostupný na <a href=\"https://t.me/TorProjectSupportBot\">Telegramu</a>. Odpovědi můžete také prohlížet na <a href=\"https://support.torproject.org/censorship/\">Portálu podpory Tor</a> a na <a href=\"https://forum.torproject.org/tag/snowflake\">Tor Fóru</a>."
-    }
+  "appDesc": {
+    "message": "Umožněte uživatelům v cenzurovaných zemích používat vaše síťové připojení pro přístup k síti Tor."
+  },
+  "popupWebRTCOff": {
+    "message": "WebRTC rozšíření nebylo detekováno."
+  },
+  "popupBridgeUnreachable": {
+    "message": "Nelze se připojit k mostu."
+  },
+  "popupDescOn": {
+    "message": "Počet uživatelů, kterým pomohl váš Snowflake obejít cenzuru za posledních 24 hodin: $1"
+  },
+  "popupRetry": {
+    "message": "Opakovat"
+  },
+  "popupRetrying": {
+    "message": "Opakování ..."
+  },
+  "popupEnabled": {
+    "message": "Zapnuto"
+  },
+  "popupLearnMore": {
+    "message": "Zjistit více"
+  },
+  "popupStatusOff": {
+    "message": "Snowflake je vypnutý"
+  },
+  "popupStatusOn": {
+    "message": "Počet momentálně připojených uživatelů:$1"
+  },
+  "popupStatusReady": {
+    "message": "Váš Snowflake je připraven pomáhat uživatelům obejít cenzuru"
+  },
+  "popupRunInBackground": {
+    "message": "Pokračovat v běhu po zavření prohlížeče"
+  },
+  "extensionOnboard": {
+    "message": "Děkujeme za instalaci webového rozšíření Snowflake!"
+  },
+  "consent": {
+    "message": "Souhlasím"
+  },
+  "extensionOptout": {
+    "message": "Tento doplněk přenáší jen minimální množství dat nutných k fungování jako Snowflake proxy. Pokud nesouhlasíte s přenosem dat uvedených výše, nebo s jakoukoli částí našich zásad ochrany soukromí, doporučujeme vám odebrat doplněk Snowflake."
+  },
+  "remove": {
+    "message": "Odebrat doplněk Snowflake"
+  },
+  "extensionConsent": {
+    "message": "Kvůli zajištění základní funkčnosti, Snowflake proxy (doplněk, který jste nainstalovali do vašeho prohlížeče) odesílají Snowflake brokerovi některá metadata o síťovém nastavení proxy. Tato metadata jsou: IP adresa proxy (vaše IP adresa), vámi hlášený typ NAT, verze snowflake protokolu který vy (proxy) používáte, fakt že proxy (doplněk, který jste nainstalovali) je webovým rozšířením a počet klientů již připojených k proxy (k vámi nainstalovanému doplňku). Tato data jsou použita pouze k navázání připojení a ke shromáždění statistiky a nejsou uložena u brokera. Prosím, podívejte se na naše <a href=\"https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/privacy\">zásady ochrany soukromí</a> pro podrobnosti k informacím, které sbíráme a zobrazujeme. Až budete připraveni, můžete souhlasit a zapnout vaší Snowflake proxy kliknutím na tlačítko níže."
+  },
+  "popupNeedConsent": {
+    "message": "Před zapnutím Snowflake prosím vyjádřete souhlas s našimi zásadami ochrany soukromí."
+  },
+  "consented": {
+    "message": "Vše je připraveno! Děkujeme, že provozujete snowflake proxy!"
+  },
+  "popupConsent": {
+    "message": "Otevřít stránku souhlasu"
+  },
+  "badgeLocalStorageOff": {
+    "message": "Místní úložiště není zapnuto."
+  },
+  "installExtension": {
+    "message": "Věděli jste, že Snowflake proxy jsou provozovány výhradně dobrovolníky? Jinak řečeno, uživateli je přiřazeno náhodné Snowflake proxy, které provozuje dobrovolník, jako jste vy! Pokud tedy chcete lidem pomoci obejít cenzuru, zvažte nainstalování a provozování Snowflake proxy. Jedinou podmínkou je, aby internet ve vaší zemi nebyl <strong>silně cenzurován</strong>."
+  },
+  "volunteer": {
+    "message": "Můžete se připojit k tisícům dobrovolníků z celého světa, kteří mají nainstalovaný a spuštěný proxy server Snowflake. Nemusíte si dělat starosti s tím, na které webové stránky lidé přistupují prostřednictvím vašeho proxy serveru Snowflake. Jejich viditelná IP adresa při prohlížení bude odpovídat jejich výstupnímu uzlu Tor, nikoliv vaší."
+  },
+  "reportingBugs": {
+    "message": "Hlášení chyb"
+  },
+  "fileBug": {
+    "message": "Pokud se setkáte s problémy s aplikací Snowflake - ať už ji používáte, nebo ji spouštíte - zvažte nahlášení chyby.  Existují dva způsoby, jak podat hlášení o chybě:"
+  },
+  "sharedAccount": {
+    "message": "Vytvořte <a href=\"https://anonticket.torproject.org/\">anonymní požadavek na podporu</a> vygenerováním identifikátoru a přihlášením se pomocí něj. Poté najděte projekt Snowflake v <strong>Seznamu všech projektů</strong> a vytvořte nový požadavek."
+  },
+  "bugTracker": {
+    "message": "<a href=\"https://anonticket.torproject.org/\">Požádejte o účet </a> na GitLabu projektu Tor, potom <a href=\"https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/issues\">otevřete nový požadavek</a> v projektu Snowflake."
+  },
+  "descriptive": {
+    "message": "Popište prosím svůj problém co nejpodrobněji a, pokud je to možné, připojte i zprávy z logů, které nám pomohou bug reprodukovat."
+  },
+  "faq": {
+    "message": "Hledám podporu s používáním Snowflake"
+  },
+  "support": {
+    "message": "Pokud se při pokusu o připojení k síti Tor pomocí Snowflake setkáte s problémy, kanál podpory Tor je dostupný na <a href=\"https://t.me/TorProjectSupportBot\">Telegramu</a>. Odpovědi můžete také prohlížet na <a href=\"https://support.torproject.org/censorship/\">Portálu podpory Tor</a> a na <a href=\"https://forum.torproject.org/tag/snowflake\">Tor Fóru</a>."
+  }
 }

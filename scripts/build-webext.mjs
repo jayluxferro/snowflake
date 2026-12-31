@@ -174,6 +174,20 @@ document.addEventListener("DOMContentLoaded", function() {
   return out;
 }
 
+const MAX_SAFARI_DESC_LEN = 112;
+
+function clampSafariDescription(text, maxLen = MAX_SAFARI_DESC_LEN) {
+  if (text.length <= maxLen) return text;
+  const budget = maxLen - 1; // leave room for ellipsis
+  let cut = text.slice(0, budget);
+  const lastSpace = cut.lastIndexOf(' ');
+  if (lastSpace > Math.floor(budget * 0.6)) {
+    cut = cut.slice(0, lastSpace);
+  }
+  cut = cut.replace(/[,;:\s]+$/u, '');
+  return `${cut}…`;
+}
+
 function validateLocaleFile(filePath, lang) {
   let parsed;
   try {
@@ -195,7 +209,7 @@ function validateLocaleFile(filePath, lang) {
       return { ok: false, reason: `key '${key}' missing string message` };
     }
   }
-  return { ok: true, count: Object.keys(parsed).length, lang };
+  return { ok: true, count: Object.keys(parsed).length, lang, data: parsed };
 }
 
 function main() {
@@ -260,7 +274,18 @@ function main() {
     }
     const destDir = path.join(outLocalesDir, lang);
     fs.mkdirSync(destDir, { recursive: true });
-    fs.copyFileSync(sourceFile, path.join(destDir, 'messages.json'));
+    const localeData = validation.data;
+    if (localeData.appDesc.message.length > MAX_SAFARI_DESC_LEN) {
+      localeData.appDesc.message = clampSafariDescription(localeData.appDesc.message, MAX_SAFARI_DESC_LEN);
+    }
+    if (localeData.appDesc.message.length > MAX_SAFARI_DESC_LEN) {
+      fail(`Locale '${lang}' appDesc still exceeds ${MAX_SAFARI_DESC_LEN} chars`);
+    }
+    fs.writeFileSync(
+      path.join(destDir, 'messages.json'),
+      JSON.stringify(localeData, null, 2) + '\n',
+      'utf8'
+    );
     validLangs.push(lang);
   }
 
